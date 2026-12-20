@@ -1,19 +1,32 @@
 # Verification of the regular arc criteria
 
-The proofs for all orders are in [the manuscript](paper.pdf). These notes identify the claims checked, the sources of the general theorems and the scope of two finite computations. The computations do not constitute a formal proof of the paper.
+The proofs for all orders are in [the manuscript](paper.pdf). These notes identify the claims checked, the sources of the general theorems and the scope of the finite computations. The computations do not constitute a formal proof of the paper.
 
 ## Reproduction
 
-Use a standard Python 3 installation with assertions enabled. Both scripts use only the standard library. Run them from a clean copy of this directory.
+Use a standard Python 3 installation with assertions enabled. All three scripts use only the standard library. Run them from a clean copy of this directory.
 
 ```sh
 python verify.py
 python verify_jets.py
+python verify_quartic.py
 ```
 
-The first script also checks the files against SHA256SUMS. To build the manuscript, run XeLaTeX on paper.tex twice with Times New Roman and TeX Gyre Termes Math available. We tested a clean build with shell escape disabled. The extracted text matched the prepared PDF. PDF timestamps and font subset names can vary between builds.
+The first script also checks the files against SHA256SUMS. To build the manuscript, run XeLaTeX on paper.tex three times with Times New Roman and TeX Gyre Termes Math available. We tested a clean build with shell escape disabled. The extracted text matched the prepared PDF. PDF timestamps and font subset names can vary between builds.
 
-## Logical dependencies
+## Quartic contact in version 2.0
+
+1. At a quadruple point [Malgrange, Chapter V](https://mathweb.tifr.res.in/Documents/Publications/Studies/SM_03-Ideals-of-Differentiable-Functions.pdf#page=88) gives a local polynomial. The identities for double roots use the classical invariants of [binary quartics](https://doi.org/10.1016/j.jsc.2008.09.004). The sign rule for a smooth square is related to [Bony, Colombini and Pernazza, Definition 1.1](https://doi.org/10.2422/2036-2145.2010.3.08). Preparation and the center are needed only for fixed data. The line tests themselves use derivatives of the original function and are closed with a fixed positive bound.
+2. For integer order k at least two, the approximating graphs may change at each precision. The absolute secant slope argument is local at a fixed base point. The resulting estimate for the difference of derivative magnitudes is uniform on the interval, since its right side is independent of the base point. Smooth selection uses a single interval for all finite orders.
+3. In the realization, finiteness of active terms for a fixed band and fixed order is separate from eventual removal of that order across bands. Section 10 imposes both requirements. The smooth test may fail in a different derivative order in each band.
+4. The conditions C, E of Section 11 use all the remaining equations. The condition E* of Section 12 concerns the quartic polynomial alone. In Section 12 the first test also checks the leading real directions. This maintains the correct derivative index when the formal tests on different charts are combined. The Gevrey argument at a triple root uses [Thilliez, Theorem 2.2.1](https://doi.org/10.1007/s00025-020-01205-4) after controlling the loss of order in even decomposition.
+The [Lean scope](lean/README.md) identifies all 22 modules. The [report](lean/verification.txt) records axiom checks for 47 theorems, including the Gδ endpoint theorem under its stated hypotheses.
+
+The [quartic checks](verify_quartic.py) use integer and rational arithmetic. They compare the rank and descent criterion on monic depressed quartics over the rational field with direct enumeration of rational roots. All coefficients below degree three range independently from −8 to 8. For each quartic the repeated-root test is combined with eleven choices of a further polynomial. Among 54,043 systems, 144 have a common root over an algebraic closure and 137 have one over the rationals. The other seven test the nonsplit case. The code also checks separation of slopes, masks of allowed signs between quadratic zeros, derivatives of the rescaled pulse through order 128, gluing of compatible first indices and finite stages of the sign restriction. Counts are in [quartic-checks.json](quartic-checks.json). The root SHA256SUMS covers files at the top level. Lean source digests appear in the separate Lean report.
+
+Additional searches on 21 December 2026 Beijing time examined smooth root selection, differentiable square roots, quartic invariants, the difference hierarchy, smooth and formal arcs, and Gevrey regularity. The sources included author pages, preprints, journal records and GitHub repository descriptions and README files. We found related results on lifting roots and on regularity of powers, including [Alekseevsky, Kriegl, Losik and Michor](https://doi.org/10.1007/BF02780330). We found no corresponding joint classification in the material examined.
+
+## Version 1 logical dependencies
 
 1. Theorem 1.1 and Corollary 7.1 concern existence of a two-sided arc with nonzero tangent through the origin. For integer differentiability the upper bound is analytic in the sense of descriptive set theory. At a fixed derivative bound, Hölder and Gevrey witnesses range over compact sets in the ambient function spaces. The lower bounds use a single construction for all regularities. In particular the sections at Hölder exponent one separate successive integer predicates. Dropping these separators would allow impossible input systems.
 2. The realization first prescribes a closed planar set. The graph Hessian minors force its curvature zero set to be the prescribed set in the plane t = 0. The first curvature derivative also vanishes there. All metrics in this construction have one Taylor series. The ambient maps between the resulting sets can have both Lipschitz constants bounded by 1 + η for any positive η. These graph metrics already embed in Euclidean four-space.

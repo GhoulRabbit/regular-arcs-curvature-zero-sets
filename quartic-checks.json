@@ -1,0 +1,14 @@
+{
+  "common": 144,
+  "compatible_charts": 1024,
+  "constrained": 54043,
+  "nonsplit": 7,
+  "pulse_orders": 128,
+  "quartics": 4913,
+  "rational": 137,
+  "repeated_integer_roots": 35,
+  "sign_masks": 21844,
+  "sign_stages": 98280,
+  "slope_values": 23276,
+  "smooth_masks": 501
+}

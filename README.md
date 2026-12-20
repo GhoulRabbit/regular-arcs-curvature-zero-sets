@@ -1,25 +1,87 @@
 # Regular arcs in the curvature zero set of a smooth metric
 
-Zirun Nie, Qiuzhen College, Tsinghua University. Version 1.0, 16 December 2026.
+Zirun Nie · Qiuzhen College, Tsinghua University · Version 2.0 · 21 December 2026
 
-[Read the paper](paper.pdf) · [XeLaTeX source](paper.tex) · [Proof checks](verification.md) · [Finite tests](verify.py) · [Jet examples](verify_jets.py)
+[Paper page](https://ghoulrabbit.github.io/regular-arcs-curvature-zero-sets/) · [Paper (PDF)](paper.pdf) · [TeX source](paper.tex) · [Citation file](CITATION.cff) · [All preprints](https://ghoulrabbit.github.io/)
 
-## Can curvature and its first derivative vanish along a smooth regular curve?
+## Can curvature and its first covariant derivative vanish along a smooth regular arc?
 
-For a smooth metric in three dimensions, let Z be the common zero set of its curvature tensor and first covariant derivative. Consider curves through a fixed point of Z with nonzero tangent there. Which regularities can occur in a continuously parameterized family, and can one choose such a curve by a Borel rule?
+We study germs through a fixed point of a smooth three-dimensional metric. With the whole Taylor series fixed, the set of parameters admitting a smooth regular arc can be any analytic set over Baire space. Even when every parameter admits one, Borel choice may fail. If the quadratic curvature term is ℓ²A ≠ 0 and the cubic is nonzero on the plane ℓ = 0, the image germ of a regular C¹ arc is unique and smooth. The geometric test is then Fσ-complete and the formal test relatively closed.
 
-Theorem 1.1 prescribes the full system of integer, smooth, Hölder and Gevrey existence predicates on Baire space. Descriptive complexity and inclusion are the only restrictions. The realizing metrics are induced by graphs in Euclidean four-space with one Taylor series, and their zero sets are carried onto one another by ambient bi-Lipschitz maps arbitrarily close to isometries. Theorem 7.2 separates existence of smooth curves from Borel choice.
+## What changes when the reduced equation starts in degree four?
 
-Theorem 8.1 treats the quadratic curvature term ℓ²A with a cubic term nonzero on the plane ℓ = 0. There is at most one regular image germ and it is smooth. Formal existence is relatively closed, while actual existence is Fσ-complete. For n ≥ 3, Proposition 8.3 proves D(3n−4) ⇒ P(n) ⇒ D(n+1) for the scalar elimination test and the normalized order-n incidence predicate. Both thresholds are sharp. Separating the two groups of scalar equations lowers the required mixed precision to n+⌊2n/3⌋−1. Theorem 8.4 gives the least uniform metric jet orders, n+2 for P(n), m for the diagonal test (m ≥ 5), and m+1 for the mixed and joint tests (m ≥ 4). Proposition 8.6 realizes any finite Hölder endpoint at a fourth power.
+With the same quadratic condition, suppose the cubic vanishes on that plane and some component starts at degree four on the normal critical surface. Theorem 9.1 gives the exact classes Σ⁰₃ for C¹, Σ⁰₄ for each integer k ≥ 2 and for smoothness, and Fσ jointly for the Hölder and Gevrey exponents. There are Borel choices. For a double root of a depressed quartic, the square and cube of a single expression are quartic invariants. This gives a common smooth square at quadruple contact. Finite lists of lines test corners and absolute secant slopes control the highest derivative.
 
-These results concern the arcs themselves. Every metric used to establish hardness in the paper already embeds isometrically in four-dimensional Euclidean space.
+## How smooth can the square root of a smooth nonnegative function be?
 
-## 曲率与一阶协变导数能否沿正则光滑曲线同时恒零？
+Corollary 9.2 realizes all compatible parameter sets at once by the nonnegative square root of one function per parameter. Each squared function can be flat at zero and in every Gevrey class of order above one. With arbitrary signs, the only additional requirement is that C¹ existence hold everywhere. The proof uses independently adjustable rounding scales at small positive minima. For instance, all finite derivative orders can occur as germs everywhere while the smooth germ exists on any prescribed Σ⁰₄ set.
 
-固定三维度量在原点的全部 Taylor 系数后，曲率临界集中过原点的正则光滑弧存在性仍可达到解析完全集的复杂度。即使每个参数都有光滑弧，也可能没有统一的 Borel 选取方法。若二次曲率主项为一个线性型的平方乘非零张量，三次项在该线性型的零平面上非零，则曲线像的芽唯一，有正则 C¹ 弧就有光滑弧。沿曲线在原点无限阶消失与在整个曲线芽上逐点恒零是两个不同条件。
+## Do formal arcs and bi-Lipschitz arcs determine the derivative threshold?
 
-## Citation
+Theorems 11.1 and 12.1 classify all the tests together. An increasing sequence of open sets records formal failure by odd first entry. On a first entry at 2j, a regular C^j arc has a smooth parametrization. For j ≥ 2, even a bi-Lipschitz arc guarantees one of class C^{j−1,1}. In the real analytic case all existence tests coincide and formal failure is complete for the first infinite level Dω of the difference hierarchy over open sets. The geometric motivation comes from local isometric embedding at curvature zeros. The realizing examples already embed in Euclidean four-space.
 
-Zirun Nie. *Regular arcs in the curvature zero set of a smooth metric*. Version 1.0, 16 December 2026. Preprint.
+[Local isometric embedding, §3](https://ghoulrabbit.github.io/curvature-zero-embedding/) · [Glaeser](https://doi.org/10.5802/aif.146) · [Bony, Colombini and Pernazza](https://doi.org/10.2422/2036-2145.2010.3.08) · [Joris](https://doi.org/10.1007/BF01899535) · [Thilliez](https://doi.org/10.1007/s00025-020-01205-4)
 
-The acknowledgment describes Astra's role in formulating the problem, proving the results, checking the arguments and drafting the manuscript.
+## 曲率与一阶协变导数能否沿一条过原点的正则光滑弧同时恒零？
+
+固定原点处全部 Taylor 系数，光滑弧存在性仍可达到解析完全集的复杂度。二次曲率项为线性型的平方乘非零张量，且三次项在零平面上非零时，正则 C¹ 弧的像芽唯一，且可光滑参数化。定理 8.4 还给出有限阶判据所需的最低统一度量喷射阶数。
+
+## 光滑非负函数的平方根有多光滑？
+
+在法向临界面上首先出现四次项时，正则 C¹ 弧的存在性恰为 Σ⁰₃，其余整数阶和光滑弧的存在性恰为 Σ⁰₄，Hölder 与 Gevrey 指数的联合条件恰为 Fσ。单个非负平方根就能同时实现全部相容的情形。定理 12.1 把形式弧和双 Lipschitz 弧也纳入分类，给出两侧分支首次可能失去可微性的阶数。
+
+## In the paper
+
+- [Page 2 — Unrestricted families](paper.pdf#page=2)
+- [Page 18 — When Borel choice fails](paper.pdf#page=18)
+- [Page 20 — Cubic contact](paper.pdf#page=20)
+- [Page 25 — Sharp orders in the scalar equations](paper.pdf#page=25)
+- [Page 27 — Least metric jet orders](paper.pdf#page=27)
+- [Page 33 — Quartic classification and square roots](paper.pdf#page=33)
+- [Page 35 — Finite tests for corners](paper.pdf#page=35)
+- [Page 36 — Recovering the last derivative](paper.pdf#page=36)
+- [Page 39 — Realization by small positive minima](paper.pdf#page=39)
+- [Page 46 — Formal arcs and the difference hierarchy](paper.pdf#page=46)
+- [Page 49 — Joint classification of the tests](paper.pdf#page=49)
+- [Page 52 — Gevrey regularity of repeated roots](paper.pdf#page=52)
+- [Page 56 — Analytic metrics and scope of the formal checks](paper.pdf#page=56)
+
+## Proofs and reproduction
+
+Lean 4.19.0 rebuilt 22 modules and audited 47 theorems. They include the Gδ endpoint test from the fourth derivative and closed incidence conditions, repeated-root identities, secant estimates and recovery of the derivative under the stated hypotheses, field descent and the eventual sign test. The paper proves the reduction to these statements, the square-root construction and the classifications.
+
+[Scope and instructions](lean/README.md) · [Fourth derivative](lean/ArcRolle.lean) · [Properness](lean/ArcProper.lean) · [Crossings](lean/ArcMargin.lean) · [Derivative limit](lean/ArcLimit.lean) · [Field descent](lean/ArcField.lean) · [Sign restriction](lean/ArcGate.lean) · [Axiom report](lean/verification.txt)
+
+The new finite checks cover 4,913 quartics, 54,043 systems with an extra polynomial equation, 21,844 sign patterns, 128 derivative orders and 98,280 stages of the sign test. Both original programs for the arc construction and jet bounds remain available.
+
+Compile the paper with XeLaTeX, Times New Roman and TeX Gyre Termes Math. Run the scripts at the repository root with Python 3.10 or later.
+
+```sh
+python -B verify.py
+python -B verify_jets.py
+python -B verify_quartic.py
+```
+
+[Verification notes](verification.md) · [Quartic program](verify_quartic.py) · [Quartic counts](quartic-checks.json) · [Original tests](verify.py) · [Jet tests](verify_jets.py) · [Root file checksums](SHA256SUMS)
+
+Astra, the GPT-6-family assistant in OpenAI Codex, developed the constructions and proofs, checked the sources, wrote the manuscript and programs and formalized the indicated parts in Lean. This is a preprint.
+
+PDF SHA-256 `6432db148faa6abe6eb984a6f2bdd83bb724a06df3fe12207e800652919c9a4d`
+
+## Citation and versions
+
+Zirun Nie. Regular arcs in the curvature zero set of a smooth metric. Preprint, version 2.0, 21 December 2026. https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/tree/v2.0
+
+- [v2.0, 21 December 2026](https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/tree/v2.0) adds Sections 9–12 on quartic contact, the square-root problem and compatibility with formal and bi-Lipschitz arcs.
+- [Typeset v1, 18 December 2026](https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/tree/872ba40c69f15354b20dd58d2c5b16c0cbe7d551) retains the common-layout revision.
+- [v1.0, 16 December 2026](https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/tree/16fcb675d8f1e99078a083d6c3e439da40a55cdf) is the original public preprint.
+
+```bibtex
+@misc{Nie2026Arcs,
+  author = {Nie, Zirun},
+  title = {Regular arcs in the curvature zero set of a smooth metric},
+  year = {2026},
+  note = {Preprint, version 2.0, 21 December 2026},
+  url = {https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/tree/v2.0}
+}
+```

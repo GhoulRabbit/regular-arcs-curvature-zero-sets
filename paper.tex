@@ -32,10 +32,10 @@
 {\fontsize{19bp}{23bp}\selectfont\bfseries Regular arcs in the curvature\\ zero set of a smooth metric\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 1.0, 16 December 2026
+\vspace{3pt}Version 2.0, 21 December 2026
 \end{center}
 \noindent\textbf{Abstract.}
-For a smooth three-dimensional metric, consider regular arcs through the origin along which the curvature and its first covariant derivative vanish. In a continuous family over Baire space, existence of a $C^k$ arc gives an analytic set of parameters, including for $k=\infty$. For $C^{k,\alpha}$ and Gevrey regularity the sets are $F_\sigma$ jointly in the parameter and the exponent. These bounds and the inclusions among the classes are the only restrictions, even for graph metrics in $\R^4$ with one fixed Taylor series. The quadratic curvature term in our examples is a square times a nonzero tensor. If the cubic term is nonzero on the zero plane of that square, the answer changes. There is at most one regular $C^1$ image germ, which admits a smooth parametrization. Existence is $F_\sigma$-complete and the formal arc condition is relatively closed.
+For a smooth metric in three dimensions we ask when its curvature and first covariant derivative vanish along a regular arc through a given point. We determine simultaneously the possible sets of parameters for all integer, Hölder and Gevrey regularities. Without a finite-order restriction, smooth arc existence can be any analytic set over Baire space. With a nonzero reduced cubic term following a quadratic square it is $F_\sigma$ and every regular $C^1$ image admits a smooth parametrization. When that reduced term first appears in degree four we obtain an intermediate classification. The exact classes are $\Sigma^0_3$ for $C^1$ arcs and $\Sigma^0_4$ for every higher integer order and for smooth arcs. The quartic invariants reduce the choice of a repeated root to signs of a common magnitude. We use a finite obstruction to differentiable crossing and a compactness argument for the highest derivative. The converse realizes every compatible system by a single nonnegative square root, even in families with Euclidean parameters jointly Gevrey of every order above one. We also classify these sets jointly with formal and bi-Lipschitz arc existence. An increasing sequence of open sets records the formal test by the parity of first entry and the precise derivative at which two branches can fail to join.
 
 \section{Which regularities occur?}
 
@@ -104,11 +104,19 @@ The leading curvature term of $g_*$ is $t^2(\dd y\wedge\dd t)^{\otimes 2}$, and 
 
 The model for this change is a depressed cubic $y^3-3a(x)y+2b(x)$. At a repeated root the derivative gives $y^2=a(x)$, and substitution gives $y^3=b(x)$. Even at points where division by $a$ fails, the smoothness of these two powers forces the root to be smooth by Joris's theorem \cite{Joris}. Section~\ref{sec:cubic} obtains the same pair of powers directly from the curvature equations. Proposition~\ref{prop:finite} gives a sharp finite version. For every $n\ge3$, testing the resulting scalar identities modulo $x^{3n-4}$ suffices to produce an arc satisfying the original equations modulo $x^n$. One fewer order of this scalar test can fail. Theorem~\ref{thm:jets} gives the exact metric jet orders for the two tests. A reduced fourth power again allows any finite Hölder endpoint, by Proposition~\ref{prop:four}.
 
+The fourth power marks a change in the decision problem itself. At a fixed value of $x$ there can be two distinct double roots. Selecting one to the left and another to the right can destroy differentiability even when the entire equation is polynomial. For example, among the double roots of $(y^2-x^2)^2$, the condition $y\ge0$ forces the corner $y=|x|$. A further difficulty appears at higher orders. If for each accuracy we find a different graph whose highest derivative is close to a continuous function, why should any one graph have a continuous highest derivative?
+
+Theorems~\ref{thm:four} and~\ref{thm:qformal} give exact tests at fourth order. A useful point is that the absolute value of a double root, after depressing the quartic, is independent of the choice of root. This observation controls both difficulties. It also leads to a converse in one-variable real analysis, Corollary~\ref{cor:root}. We can prescribe the regularity of a nonnegative square root simultaneously for all the orders, including the possible inclusion or exclusion of each borderline exponent.
+
+There is a final compatibility problem. Can the formal test be prescribed independently of what actually happens on intervals? Theorem~\ref{thm:joint} answers this by a sequence of open sets. The first set containing the parameter decides the formal test by its parity. If its index is $2j$, every regular $C^j$ arc has a smooth image germ, and a bi-Lipschitz arc already guarantees a $C^{j-1,1}$ arc for $j\ge2$. All the freedom left by this rule can be realized.
+
 \subsection{Related questions and method}
 
 Debs and Saint Raymond \cite{Debs} determined the descriptive complexity of arc-connectedness for planar compact sets. Their predicate quantifies over all pairs of endpoints and asks for a topological arc. In the present problem we fix one point and require a nonzero tangent there. Every set in our planar construction is arc-connected, and the sets are all ambiently bi-Lipschitz equivalent. The distinction comes entirely from the regularity of the individual arcs. We use the description of analytic sets by closed witnesses and Borel uniformization as in~\cite{Kechris}.
 
 The intersection of the Gevrey classes of orders greater than one is a familiar nonquasianalytic function space, discussed in \cite[Section~11]{Rainer}. Section~\ref{sec:geometry} gives a direct construction in this space that turns a parameterized family of closed planar sets into graph metrics. The main step is to arrange those planar sets. Each is a union of graphs labeled by a Cantor set. The labels encode proposed witnesses, and the graphs record their validity in the sizes of derivatives on a sequence of disjoint intervals. For the Hölder and Gevrey conditions we approximate the endpoint exponent of each closed piece from the side that preserves the bound at the endpoint. Section~\ref{sec:choice} shows how to recover witnesses from arcs, even when the arc is given with an arbitrary regular parametrization.
+
+For the fourth-order problem we draw on the theory of signed square roots. Glaeser \cite{Glaeser} identified the role of zeros and small positive minima, and Bony, Colombini and Pernazza \cite{BCP} gave sharp regularity results under hypotheses at the minima. Their sign prescription at finite-order zeros is particularly relevant here. For smooth curves of polynomials with all roots real, Alekseevsky, Kriegl, Losik and Michor \cite{AKLM} studied smooth choice of the roots under conditions on contact of infinite order. Here the remaining roots may be complex, and the additional equations may force incompatible signs even for the real repeated roots. We ask for the Borel complexity of existence in families and realize the full range of parameter sets, allowing arbitrary dependence between regularities subject to the necessary inclusions and class bounds.
 
 \section{Compactness and the upper bounds}\label{sec:bounds}
 
@@ -732,7 +740,6 @@ The remaining entries of $\mathcal W$ on this plane are zero or, up to sign, amo
 Thus $T=0$, $G=P$, $u=\sqrt3\,y$ and $a=3x^{2p}$. The $y^3$ coefficient ensures $g\in\mathcal Q$. The entries $P,P_x,P_y$ and $\beta_-$ vanish on $y=x^p$, while $\beta_+$ vanishes on $y=-x^p$. The extra equation $-b+ua=0$ holds on the first branch because it is a repeated root of $P$. Hence every diagonal equation is exact. The odd coefficients for $P,P_x,P_y$ have orders $2p,2p-1,+\infty$, respectively, and the odd coefficients for $\beta_\pm$ have order $e$. Each even coefficient is therefore plus or minus $\sqrt3\,x^p$ times its odd coefficient. All mixed residuals have order at least $p+2e=n+L-1$, with equality for the pair $\beta_+,\beta_-$. But $\beta_+-\beta_-=2x^{n-1}$ excludes $P_n$, since the normal equation would force $t=0$ modulo $x^n$. This proves the remaining sufficient precision is sharp.
 \end{proof}
 
-
 \subsection{The metric jets needed by the two tests}
 
 Proposition~\ref{prop:finite} compares precisions in the curve parameter. The jet of the metric needed to compute a given test is a separate question. For example, for $n=4$ the implication uses $D_8$, whose direct evaluation can require the ninth metric jet, while $P_4$ itself depends only on the sixth. We give the exact general bounds.
@@ -878,12 +885,670 @@ Finally take the graph of
 The numerator of $R_{tyty}$ is $(t^2+P)(1+t^2P_{yy}/2)-t^2P_y^2$, bounded below near $0$ by $(t^2+P)/2$. At $t=P=0$ both first derivatives of $P$ vanish, so the Hessian of $f$ has rank one and the third derivatives vanish. Thus $Z(g)$ is exactly the germ of $t=0$, $y=\pm h(x)$. The normal equation for $S_{tyty}$ gives $T=0$. On that surface take $G=R_{tyty}=P/(1+y^2)$, with leading term $y^4$. Flatness of $r$ gives the common metric series and the stated curvature terms. Every regular arc normalizes over $x$ and must keep one sign on the positive half, because $h>0$ there. The estimates and the obstruction on that half prove all assertions.
 \end{proof}
 
-\Needspace{25\baselineskip}
-\section*{Acknowledgment}
-Zirun Nie proposed exploring a connection between local isometric embedding and mathematical logic. Astra, an OpenAI Codex assistant, formulated the question of simultaneous realization for curvature zero sets, constructed the examples, developed and checked the proofs, searched the literature and wrote the manuscript.
+\section{The fourth-order stratum}\label{sec:four}
 
-\begin{thebibliography}{9}
-\raggedright
+The last example leaves two questions. How complicated can the test for an arc be when the reduced equation has a fourth-order term? Can all the regularity thresholds still be prescribed together? The answer involves just two additional levels of the Borel hierarchy.
+
+Write $\Sigma^0_1$ for the open sets, $\Pi^0_j$ for complements of $\Sigma^0_j$ sets, and $\Sigma^0_{j+1}$ for countable unions of $\Pi^0_j$ sets. Thus $\Sigma^0_2$ means $\F$ and $\Pi^0_2$ means $G_\delta$. We use relative classes in the parameter space at hand.
+
+As in Section~\ref{sec:cubic}, use $S=(\det g)R$ and write $\mathcal W=(S,\partial S)$. Define $\mathcal Q_4$ by the following requirements.
+\begin{enumerate}
+\item $R_0=R_1=0$, $R_2=\ell^2 A\ne0$, and $R_3$ vanishes on $\ker\ell$.
+\item In some adapted linear coordinates $(x,y,t)$ with $t=\ell$, choose a scalar linear combination $h$ of the components of $S$ with $h_{tt}(0)\ne0$. Solve $h_t=0$ for $t=T(x,y)$. For at least one such choice, some component of $S(x,y,T(x,y))$ has a nonzero term of degree four.
+\end{enumerate}
+Every restricted component vanishes to order at least four, since $T$ starts in degree at least two. Choose a component $G$ as in the second condition and take the $y$-axis so that $G_{yyyy}(0)\ne0$.
+
+\begin{theorem}\label{thm:four}
+Let $X$ be any metric space. For continuous families $X\to\mathcal Q_4$, the possible systems $(A_k,H_k,A_\infty,B)$ are given by the following conditions.
+\begin{enumerate}
+\item $A_1$ is $\Sigma^0_3$. For $2\le k\le\infty$, $A_k$ is $\Sigma^0_4$. Also $A_\infty\subseteq\bigcap_{k<\infty}A_k$, where the intersection starts at $k=1$.
+\item The two joint $\F$ conditions, monotonicities and inclusions in parts \textup{(2)} and \textup{(3)} of Theorem~\ref{thm:main} hold with $\B$ replaced by $X$.
+\end{enumerate}
+On each domain of existence the corresponding arcs can be chosen Borel measurably, including for $k=\infty$.
+
+In the realization, all metrics are induced by graphs in $\R^4$, have the same full Taylor series at $0$, and belong to every $\G^s$ for $s>1$. For $X$ open in a Euclidean space this last regularity holds jointly in the parameter and the spatial variables. In each example $Z(g)$ is locally the graph
+\[
+ t=0,\qquad y=\sqrt{a(x)},
+\]
+where $a$ is smooth, nonnegative and flat at $0$. In particular there is at most one regular image germ. The reduced equation starts with $y^4$.
+\end{theorem}
+
+For instance take all finite orders and all their Hölder conditions everywhere, and take $B$ empty. Even with a unique graph at every parameter, existence of a smooth germ can specify \emph{any} $\Sigma^0_4$ subset of the real line. For each finite $k$ the corresponding class in the theorem is also exact. Take orders below $k$ and their Hölder conditions everywhere, prescribe $A_k$ in the indicated class, and take all remaining conditions empty.
+
+The proof will also give a classification for roots of functions of one variable.
+
+\begin{corollary}\label{cor:root}
+The same list of systems is exact for the regularity at $0$ of the nonnegative square root of a continuous family of smooth nonnegative functions of one variable. The realizing functions may be taken flat at $0$. If one asks instead for \emph{some} signed square root of the indicated regularity, the only extra restriction is $A_1=X$. In this latter realization all zeros may be taken flat and both versions of the root problem have identical answers. Both realizations have the same joint Gevrey regularity for the squared functions as in Theorem~\ref{thm:four}.
+\end{corollary}
+
+\subsection{Graphs in a fixed rectangle}
+
+Let $I,J$ be compact nondegenerate intervals. Suppose $G$ is smooth on a neighborhood of $I\times J$, with $G_{yyyy}$ nowhere zero there. Fix a slightly larger compact interval $J^+$ containing $J$ in its interior, with $G$ defined on $I\times J^+$. Consider a closed set $F$ in the rectangle with
+\[
+ (x,y)\in F\quad\Longrightarrow\quad G(x,y)=G_y(x,y)=0.
+\]
+A selection will mean a function $f:I\to J$ with graph in $F$. Allow the data to vary over a metric parameter space, with $G$ varying continuously in the smooth topology and $F$ having closed incidence set. One may include other closed constraints on the whole graph, for example values at specified points. We require closedness jointly with the parameter in the uniform topology.
+
+\begin{proposition}\label{prop:rectangle}
+The existence of a continuous selection which is $C^1$ on the interior of $I$ is $\Pi^0_2$. For each integer $k\ge2$, existence of a $C^k$ selection on the closed interval is $\Pi^0_3$, as is existence of a smooth selection there. In the last assertion it suffices that for every finite $k$ some $C^k$ selection exists on that same interval.
+\end{proposition}
+
+Two facts will be used in the proof. First, each vertical fiber has at most two points by Rolle's theorem with multiplicities. The continuous selections are compact even over convergent data. When the parameters converge, any sequence of continuous selections has a uniformly convergent subsequence with admissible limit. Indeed failure of equicontinuity would give pairs of arguments converging to the same $x$ with the two limiting values distinct. By the intermediate value theorem and closed incidence the entire interval between the limits would belong to the limiting fiber. Now apply Arzelà--Ascoli.
+
+The second fact concerns the magnitude common to different selections. It will be important that we can prove it for each \emph{fixed} set of data. The centers in the following lemma need not be chosen continuously in the parameter.
+
+\begin{lemma}\label{lem:centre}
+There is a smooth $c$ on $I$ such that $|f-c|$ is the same for all continuous selections $f$. Locally at any interior point where a selection passes through a quadruple root one can choose the center so that $(f-c)^2$ is smooth.
+\end{lemma}
+\begin{proof}
+At a pair of distinct double roots both zeros of $G_y$ are simple, so their continuations as critical points are smooth. Use their midpoint locally. At a single root of multiplicity two or three no second value is possible nearby within $F$, by closed incidence, compactness of $J$ and Rolle's theorem in a smaller neighborhood. Here any center works. The same is true near an empty fiber.
+
+At a quadruple root apply the smooth preparation theorem \cite[Ch.~V]{Malgrange} in the variable $y$. After a smooth translation $u=y-c(x)$ the polynomial factor, up to a nonvanishing smooth multiplier, is
+\[
+             u^4+p(x)u^2+q(x)u+r(x).
+\]
+Shrink the neighborhood in $x$ so that it accounts for the whole fiber of $F$. At a repeated root $u$ we have
+\[
+             q=-4u^3-2pu,\qquad r=3u^4+pu^2 .
+\]
+For $d=6u^2+p$ these give
+\begin{equation}\label{eq:invariant}
+          d^2=p^2+12r,\qquad d^3=p^3-36pr+\tfrac{27}{2}q^2 .
+\end{equation}
+These are the classical quartic invariants $I$ and $-J/2$ in the depressed coordinates \cite{invariants}. The cube determines $d$, hence $u^2$, without any choice of root. Along a selection the two powers give smoothness of $d$ by Joris's theorem, so $u^2$ is smooth as well.
+
+The local centers can be patched by a smooth partition of unity, since wherever there are two possible values their midpoint is forced. The local smooth-square assertion uses the center from the prepared polynomial.
+\end{proof}
+
+\subsection{Corners and a finite obstruction}\label{sec:corner}
+
+We first identify how a continuous selection can fail to be $C^1$ in the interior. At a double root the implicit function theorem applies to $G_y$. At a triple root use the square and cube computation of Section~\ref{sec:cubic}, with the coordinate $x$ translated to the point in question. In both cases the selection is smooth locally.
+
+At a quadruple root the selection is locally a smooth translate of a continuous signed square root $v$ of a smooth nonnegative function $a$. Recall the one-variable argument of Glaeser \cite{Glaeser} and the sign rule of Bony, Colombini and Pernazza \cite[Definition~1.1]{BCP}. At a zero $b$ of $a$ with $a''(b)>0$, write
+\[
+             a(x)=(x-b)^2 l(x),\qquad l(b)>0 .
+\]
+The two sides of $v$ are each a choice of sign times $(x-b)\sqrt{l(x)}$. Either they agree in the choice of sign and extend smoothly, or the one-sided derivatives differ. Call the latter case a corner.
+
+At a zero $b$ with $a''(b)=0$ we have $v'(b)=0$. All derivatives of first order on the nonzero set nearby tend to zero as $x\to b$. Indeed let $M$ bound $|a''|$ on $[b-2r,b+2r]$. If $M>0$ and $|x-b|\le r$, then $|a'(x)|\le Mr$ and Taylor's formula at $x$ evaluated at $x-a'(x)/M$ yields
+\[
+                   a'(x)^2\le 2M a(x).
+\]
+Thus $|v'|\le\sqrt{M/2}$ where $a>0$, and the same bound holds for the one-sided slopes at quadratic zeros. If $M=0$ the square root is locally zero. Letting $r$ decrease proves that a selection without corners in the interior is $C^1$ there.
+
+A direct test for a corner is useful because preparation was performed for a single parameter. Suppose the two slopes at $(b,f(b))$ are $v_1\ne v_2$. Take the first nonzero homogeneous part $P$ of the Taylor expansion of $G$ there. Its degree is at most four. The identities $G=G_y=0$ along the graph imply
+\[
+       P(1,v_i)=P_y(1,v_i)=0\quad(i=1,2)
+\]
+by approaching from each side. Consequently $G$ has order four and
+\[
+       P(X,Y)=c_0(Y-v_1 X)^2(Y-v_2 X)^2,\qquad c_0\ne0.
+\]
+Choose a line $L$ through the point of slope strictly between $v_1$ and $v_2$. On some interval $[a_-,a_+]\subset I$ with $a_-<b<a_+$ we have
+\begin{equation}\label{eq:line}
+      |G(x,L(x))|\ge\delta |x-b|^4\qquad(\delta>0).
+\end{equation}
+The two endpoint values of $f-L$ have the same strict sign if the interval is short enough.
+
+Consider all tests of this type. Require $L([a_-,a_+])\subseteq J^+$, $L(b)\in J$, vanishing of the full jet of $G$ through degree three at $(b,L(b))$, and \eqref{eq:line}. A continuous selection $v$ passes the test if
+\[
+            (v(a_-)-L(a_-))(v(a_+)-L(a_+))\le0 .
+\]
+Every selection passes through $(b,L(b))$, since a quadruple root leaves no room for any other repeated root in $J$. If $v$ is differentiable at $b$, substitution into the degree-four expansion shows that its slope differs from $L'$ by \eqref{eq:line}. Thus $v-L$ changes sign at $b$ and has no further zero on the interval. This proves that a continuous selection is $C^1$ in the interior exactly when it passes every test.
+
+If no such selection exists, a finite list of tests already suffices to exclude every continuous selection, by compactness. The list can be empty. For a fixed list length, bound the slopes by an integer $M$, take $\delta=1/M$ and require both $b-a_-$ and $a_+-b$ to be at least $1/M$. The lists now range over a compact space, and validity of the tests is closed jointly with the parameter. Existence of a continuous selection passing the list is also closed, by the sequential compactness over converging data. Its negation is open. Intersecting that open condition with validity gives an $\F$ set, which stays $\F$ under projection along the compact space of lists. The union over $M$ and the lengths is still $\F$. This proves the first assertion of Proposition~\ref{prop:rectangle}.
+
+\subsection{Approximating the highest derivative}\label{sec:approximate}
+
+Fix a finite $k\ge2$. Consider the following criterion. For each integer $j\ge1$ there are a $C^{k-1,1}$ selection $f_j$ on $I$ and a polynomial $P_j$ with rational coefficients such that
+\begin{equation}\label{eq:weak}
+          \operatorname{Lip}\big(f_j^{(k-1)}-P_j\big)\le1/j.
+\end{equation}
+For fixed $P_j$ this is closed in $C^{k-1}$. An integer bound on the $C^{k-1,1}$ norm restricts the search to a compact subset in that topology. Taking the union over polynomials and bounds and the intersection over $j$ gives a $\Pi^0_3$ test. Necessity follows by approximating $f^{(k)}$ uniformly by a rational polynomial and taking its antiderivative.
+
+The difficulty is that the selections in \eqref{eq:weak} may change with $j$, and nothing in the test bounds the oscillation of $P_j'$. Put $u_j=f_j-c$, with the center of Lemma~\ref{lem:centre}. The $|u_j|$ agree on $I$. For any two continuous real functions $v,w$ with $|v|=|w|$, and each $x$, we have
+\[
+               |v(y)-v(x)|=|w(y)-w(x)|
+\]
+for all $y$ sufficiently close to $x$. At a common zero this is immediate. Away from zero each function keeps its sign locally. Taking absolute slopes and passing to the limit, we see by induction that the $|u_j^{(l)}|$ agree for all $l\le k-1$.
+
+Write
+\[
+          v_j=u_j^{(k-1)},\quad Q_j=P_j-c^{(k-1)},\quad p_j=Q_j'.
+\]
+By \eqref{eq:weak}, every secant slope of $v_j$ is within $1/j$ of the corresponding secant slope of $Q_j$.
+At a fixed $x$ the absolute secant slopes of $v_i,v_j$ coincide for nearby endpoints $y$. Letting $y\to x$ gives
+\[
+             \big||p_i(x)|-|p_j(x)|\big|\le1/i+1/j .
+\]
+Thus the magnitudes $|p_j|$ converge uniformly. In particular they are uniformly bounded and equicontinuous. The $p_j$ themselves are equicontinuous. On every subinterval the oscillation of a continuous real function is at most twice the oscillation of its absolute value, since a change of sign requires a zero.
+
+Pass to a subsequence along which $p_j$ converges uniformly to a continuous function $p$. The slope bound now gives a common Lipschitz constant for the $v_j$. Together with the common magnitudes of the lower derivatives this gives, after further extraction, convergence of $u_j$ in $C^{k-1}$ to $u$, where $u+c$ is a selection. For $v=u^{(k-1)}$ and $x\ne y$, the mean value theorem for $Q_j$ and passage to the limit give
+\[
+      \left|\frac{v(y)-v(x)}{y-x}-p(x)\right|
+      \le \sup_{t\ \text{between }x,y}|p(t)-p(x)|.
+\]
+Thus $v'=p$ with one-sided derivatives at endpoints. This proves sufficiency.
+
+If there are selections in every finite class, take one for each $k$. For each fixed $l$ the absolute values of all derivatives through $l+1$ after subtracting $c$ agree for the tail $k>l$. Compactness in $C^l$ and diagonal extraction give a smooth selection. This proves Proposition~\ref{prop:rectangle}.
+
+\subsection{From rectangles to arcs}
+
+Work locally in $\mathcal Q_4$. The linear coordinates and restrictions used at the start of this section may be chosen continuously on an open neighborhood of each metric in the relative topology. In detail, recover the plane from a fixed component of $R_2$ whose quadratic form has a nonzero row. That row gives a continuously varying normal covector, up to scale. Complete it to a coframe by two fixed covectors. A fixed choice of coefficients for $h$ works on a smaller neighborhood, and the equation $h_t=0$ has a unique solution on a common small rectangle there. The uniform implicit function theorem here follows from a strict bound away from zero for $|h_{tt}|$, opposite signs on the two outer faces and repeated implicit differentiation. Thus $T$ and the chosen component $G$ vary continuously in the smooth topology. The fourth derivative in $y$ stays nonzero on a common smaller rectangle. Take a countable subcover of such neighborhoods.
+
+Every point of $Z(g)$ nearby satisfies $t=T(x,y)$ and $G=G_y=0$. A regular tangent at zero lies in $t=0$ and annihilates the leading quartic of $G$. Since $G_{yyyy}(0)\ne0$, its $x$-component is nonzero. Consequently a $C^k$ arc exists exactly when on some sufficiently small interval $I$ centered at zero there is a selection through zero, with $F$ given by all the equations
+\[
+       \mathcal W\bigl(x,y,T(x,y)\bigr)=0
+\]
+on a fixed small closed rectangle. For $C^1$ we can take the interior condition and shrink once more. For $C^\infty$ we require the common interval in Proposition~\ref{prop:rectangle}. A countable union over radii and charts gives the stated classes. The joint Hölder and Gevrey conditions were proved in Section~\ref{sec:bounds}. In particular they require no Gevrey regularity of $T$ for a general metric.
+
+To choose a selection, first take the earliest chart and interval that work in a fixed enumeration. The tests in the proposition remain Borel with additional uniform closed conditions. The desired continuous selections form a compact set in the uniform topology. For the interior $C^1$ condition this follows from the closed crossing tests. For $C^k$ use the common derivative magnitudes after subtracting the center.
+Indeed for the highest derivative the common magnitude is continuous. Its modulus of continuity, doubled, bounds that of any signed choice, since a change of sign requires a zero in between. The lower derivatives have common bounds as well. This gives compactness by Arzelà--Ascoli, and diagonal extraction works for the smooth class.
+
+Successively impose closed balls of radii tending to zero in the uniform norm, at each step using the first center in a countable dense set for which feasibility is retained. The centers converge to an admissible selection and the choices are Borel. Shrink to a closed interior interval in the $C^1$ case. The inclusions of the corresponding differentiability spaces into the continuous functions are continuous injections of Polish spaces, hence have Borel inverses on their images. Substituting $T$ recovers the arcs. For the joint Hölder and Gevrey conditions use the choice with compact witness bounds in Section~\ref{sec:choice}. This proves the upper bounds and choice assertions of Theorem~\ref{thm:four}.
+
+\section{Prescribing a single square root}\label{sec:pulses}
+
+We prove the converse in Theorem~\ref{thm:four}. Our nonnegative function $a_z$ will be a sum of squares with disjoint supports. Its square root $h_z$ will be forced as the only possible graph, by an extra equation distinguishing the two signs. The construction uses a feature of
+\[
+         v\longmapsto \sqrt{v^2+\delta^2}.
+\]
+Its slope is bounded by one, but it makes a transition of fixed size in that slope over a distance of order $\delta$. After squaring, the small scale disappears from every derivative of positive order. This allows us to pay for all the derivatives of the squared function on a large interval while setting the regularity of the root on a much smaller one.
+
+\subsection{Intervals, coefficients and convergence}
+
+For each integer $m\ge1$ use the open interval
+\[
+                 D_m=(2^{-m-1},2^{-m}).
+\]
+The conditions below specify countably many functions in each $D_m$. Assign them closed intervals of positive radii, mutually disjoint and contained in $D_m$. Enumerate \emph{all} these intervals once, with indices $n\ge1$. In a given interval write $v$ for displacement from its center and $R<1$ for its radius.
+
+Choose $0\le\chi\le1$ supported in $[-1,1]$ and equal to one on $[-1/2,1/2]$, positive on $(-1,1)$, in every $\G^s$ for $s>1$. Such a cutoff is obtained by integrating and normalizing products of translates and dilates of the one-sided function $\phi_+$ of Section~\ref{sec:geometry}. Set
+\begin{equation}\label{eq:pulse}
+       H(v)=b\chi(v/R)\sqrt{v^2+\delta^2},
+       \qquad b\ge0,\qquad 0\le\delta\le R/4 .
+\end{equation}
+The coefficients can depend on the parameter $z$. Write $H_{n,z}$ in the original $x$-coordinate and let
+\[
+           h_z=\sum_n H_{n,z},\qquad a_z=\sum_n H_{n,z}^2=h_z^2 .
+\]
+Both functions are zero outside the chosen intervals.
+
+For an open set $V\subseteq X$ choose a continuous $\theta_V:X\to[0,1]$ positive precisely on $V$, for instance the distance to the complement truncated at one, using one for the whole space. When $X$ is open in Euclidean space choose $\theta_V$ in all $\G^s$, $s>1$, by the positive sum of rectangle functions in Section~\ref{sec:geometry}, using rectangles in $V$.
+We also use functions $\lambda_{V,l}$, $l\ge0$, with values in $[0,1]$ and with the same regularity. They all vanish off $V$, and at every $z\in V$ only finitely many are nonzero, at least one of them equal to one. Take
+\[
+                \lambda_{V,l}(z)=\chi_0(2^l\theta_V(z)),
+\]
+where $\chi_0$ is a cutoff supported in $[1/2,3]$ and equal to one on $[1,2]$. Composition in each of the Gevrey classes follows from \cite[Theorem~1]{RS}.
+
+In all choices impose, for every integer $p\ge0$,
+\begin{equation}\label{eq:diagonal}
+       \|\partial_x^p H_{n,z}^2\|_\infty\le 2^{-n}(p!)^{1+1/n}
+                       \quad\text{uniformly in }z .
+\end{equation}
+In the Euclidean case also impose the analogous bound for all derivatives of total order $p$ in $(x,z)$ for $z$ in the $n$th compact set of a nested compact exhaustion of $X$, with interiors covering $X$. In addition take
+\[
+             \|H_{n,z}\|_\infty\le 2^{-n}\inf(D_m)^n
+                  \qquad\text{for a term in }D_m .
+\]
+To see the available freedom, with fixed interval and fixed functions of the parameter,
+\[
+         H^2=b^2\chi(v/R)^2(v^2+\delta^2).
+\]
+Each fixed factor in this formula will belong to $\G^{1+1/(2n)}$ in the relevant variables, with uniform $x$-bounds since the parameter factors are bounded. The extra factorial power in \eqref{eq:diagonal} absorbs any fixed exponential in the derivative order. Hence a sufficiently small constant prefactor in $b$ suffices. In particular if $b$ tends to zero with a constant $\delta\downarrow0$ through a scalar factor, the requirements can be met by decreasing $\delta$. In the one construction in which $\delta$ varies with $z$, it will be fixed before choosing the small multiplier.
+
+The bounds give continuous dependence of $a_z$ in the smooth topology by uniform convergence of each derivative. The tail starting at $n$ with $1+1/n\le s$ obeys a $\G^s$ bound, also jointly on each compact set in the Euclidean case after increasing $n$ if needed. Each initial part is in $\G^s$ as well. The squared functions are flat at zero, and $h_z(x)=o(|x|^l)$ there for every $l$ by the value bound and disjointness.
+
+We record two ways of combining the estimates on the root. If the $C^j$ norms of the terms tend to zero, the sum is $C^j$, since each finite tail has norm bounded by the supremum of its individual norms, using the maximum over derivative orders. A common $\alpha$-Hölder bound on the top derivative then gives a bound at most twice as large for the sum. For points in distinct intervals compare each with a boundary point between them. The same statements apply on any tail of the intervals $D_m$.
+
+\subsection{The derivative estimates}
+
+Suppose $0<\delta\le R/4$. For $j\ge1$ we have
+\begin{equation}\label{eq:pulseest}
+       \|H^{(j)}\|_\infty\le C_j b\delta^{1-j},\qquad
+       [H^{(j)}]_\alpha\le C'_j b\delta^{1-j-\alpha}
+                    \quad(0<\alpha\le1),
+\end{equation}
+with constants independent of $R,\delta,\alpha$. Here the brackets denote the Hölder seminorm. For positive derivative orders the derivatives of $W(t)=\sqrt{1+t^2}$ are bounded on $\R$, by differentiation on a bounded interval and expansion in $1/t$ at infinity. Rescaling gives the first bound for the factor $\delta W(v/\delta)$. In Leibniz's rule the term with no derivative on that factor is bounded by $C_j b R^{1-j}$, and all others satisfy the estimate since $\delta\le R$. For the second bound use order $j+1$ for distances at most $\delta$ and order $j$ otherwise.
+
+For each fixed $j\ge1$ choose $u_j,v_j\in[-1,1]$ at which $W^{(j)}$ takes different values. This is possible since $W$ is analytic and is no polynomial. On the central part of the interval,
+\begin{equation}\label{eq:pulselower}
+       |H^{(j)}(\delta u_j)-H^{(j)}(\delta v_j)|
+                     =c_j b\delta^{1-j},\qquad c_j>0 .
+\end{equation}
+In particular a sequence of such increments bounded away from zero precludes $C^j$ on a compact interval containing them if $\delta\to0$.
+
+\subsection{Closed pieces of the required sets}
+
+Use increasing exhaustions as follows, with $m$ indexing $D_m$.
+\begin{enumerate}
+\item For each $k$ take closed sets $L_{k,m}\subseteq X\times [0,1]$, decreasing in the exponent within each fiber, with union $H_k\cup(X\times\{0\})$. Write $E_{k,m}$ for increasing closed sets exhausting the projection of $H_k$ onto $X$ (without the added zero exponents).
+\item Take closed sets $J_m\subseteq X\times[1,\infty)$, increasing in the exponent within each fiber, with union $B$. Put $E_{\infty,m}=\pr_X J_m$, also closed.
+\item Write $A_1=\bigcup_m P_{1,m}$ with $P_{1,m}$ increasing $G_\delta$ sets. For $2\le k\le\infty$ write $A_k=\bigcup_m P_{k,m}$ with $P_{k,m}$ increasing $\Pi^0_3$ sets.
+\end{enumerate}
+For the first two choices start with the first $m$ closed pieces in the given $\F$ presentations. Restrict exponents to $[1/m,1]$ and $[1,m]$, respectively, before projecting and taking the downward or upward closure in the exponent. The projections are closed by compactness. The prescribed monotonicity gives the asserted unions. The last choice uses closure of the respective classes under finite unions.
+
+In $D_m$ use the finite orders $k\le m$ and the two indices for smoothness and Gevrey regularity. The role of the closed sets $E_{k,m}$ is to remove a lower-order obstruction completely once a stronger requirement is in effect. In particular, \emph{all} terms below except the Gevrey terms are zero if $z\in E_{\infty,m}$. This simultaneous restriction matters since the number of finite orders being tested grows with $m$.
+
+\subsection{Testing the integer orders}
+
+Put $V_{k,m}=X\setminus(E_{k,m}\cup E_{\infty,m})$ for finite $k$, and $V_{\infty,m}=X\setminus E_{\infty,m}$. For finite $k$ also put
+\[
+                O_{k,N}=\{z:(z,1)\notin L_{k,N}\},\qquad O_{\infty,N}=X.
+\]
+A condition $z\in O_{k,N}$ with $N$ growing \emph{within} one $D_m$ will make each finite-order test there consist of just finitely many nonzero terms when $z\in A_\infty$. The exhaustion in $m$ alone would not achieve this. The first successful $m$ for a Lipschitz bound can tend to infinity with the order of differentiation.
+
+\smallskip
+\noindent\textit{First derivatives.}
+Write $P_{1,m}=\bigcap_i U_i$ with $U_i$ open. For each $i\ge1$ use one interval with
+\[
+       \delta=(R/4)\theta_{U_i}(z),\qquad
+       b=\varepsilon_n\theta_{V_{1,m}\cap O_{1,i}}(z).
+\]
+Take $0<\varepsilon_n\le2^{-n}$ small enough for the bounds of Section~\ref{sec:pulses}. If $z$ does not belong to $H_1(1)$ and lies in $V_{1,m}$, a failed open condition gives a corner at the center of the corresponding term. If all the open conditions hold, the terms are smooth and their first derivatives are uniformly bounded by $C_1 2^{-n}$. Thus on a tail of good intervals the contribution is $C^1$, even though the rounding may take place on arbitrarily short scales.
+
+\smallskip
+\noindent\textit{Higher derivatives and smoothness.}
+For $2\le k\le m$ and for $k=\infty$ write
+\begin{equation}\label{eq:rows}
+           P_{k,m}=\bigcap_{i\ge1}\bigcup_{j\ge1} F_{ij},
+             \qquad F_{ij}\subseteq F_{i,j+1}\quad\text{closed}.
+\end{equation}
+The sets in \eqref{eq:rows} depend on $k,m$. Let $W_{ij}=(V_{k,m}\cap O_{k,i+j})\setminus F_{ij}$. For each $(i,j,l)$ use one interval with
+\[
+      d=\begin{cases}
+          k& (k<\infty),\\
+          m+i+2& (k=\infty),
+         \end{cases}
+     \qquad
+      b=2^{-m-i}\lambda_{W_{ij},l}(z)\,\delta^{d-1}.
+\]
+Take constant $0<\delta\le\min(R/4,2^{-n})$ so small that \eqref{eq:diagonal} and the value bound hold and
+\[
+                    \|H\|_{C^{d-1}}\le2^{-n}.
+\]
+This is possible by \eqref{eq:pulseest}. The $d$th derivative has size at most $C_d2^{-m-i}$.
+
+Assume $z\in V_{k,m}$ and, for finite $k$, $z\notin H_k(1)$. If row $i$ succeeds, there are only finitely many nonzero terms in it. This uses both increase in $j$ and the pointwise finiteness of the functions indexed by $l$. If it fails, infinitely many terms have $\lambda_{W_{ij},l}(z)=1$. Equation~\eqref{eq:pulselower} gives increments of size $c_d2^{-m-i}$ over distances tending to zero. The root has no $C^d$ extension across all these intervals, even if we allow the sign to be chosen separately on each. If $z\notin V_{k,m}$ all terms for this $k,m$ are zero. For finite $k$ with $z\in H_k(1)$, only finitely many $(i,j)$ can contribute for fixed $m$, by $O_{k,i+j}$. For every $z$ a successful row has only finitely many active terms.
+
+For fixed finite $k$, on any tail of good $D_m$ the $k$th derivatives of these terms tend uniformly to zero as $n\to\infty$. For bounded $m+i$ only finitely many terms are active. On arbitrary $D_m$ the $(k-1)$st derivatives have a common Lipschitz bound $C_k$. For the smoothness test, on a tail of good $D_m$ each fixed $d$ occurs in only finitely many nonzero terms, and the contributions with larger $d$ tend to zero in $C^d$ by the lower derivative bound. Thus this part is smooth on that tail. Even if the smoothness test fails, the terms for it are $C^j$ in the aggregate on $D_m$, $m\ge j$, and across their accumulation at zero, for each fixed finite $j$.
+
+\subsection{Testing the Hölder exponents}
+
+Enumerate the rationals in $(0,1)$ as $q_i$, $i\ge1$. For $k\le m$, $q=q_i$ and each repetition $j\ge1$ form the open set
+\[
+           V_{ij}=(\{z:(z,q)\notin L_{k,m}\}\cap O_{k,i+j})\setminus E_{\infty,m}.
+\]
+Use an interval for each $(i,j,l)$ at this $k,m$, with
+\[
+           b=\lambda_{V_{ij},l}(z)\delta^{k+q-1}.
+\]
+Take $0<\delta\le\min(R/4,2^{-n})$ small enough for \eqref{eq:diagonal}, the value bound and $\|H\|_{C^k}\le 2^{-n}$. This last choice is possible even for arbitrarily small positive $q$.
+
+If $(z,\alpha)\in L_{k,m}$, every nonzero term here has $q>\alpha$, so \eqref{eq:pulseest} gives a common bound $C'_k$ on the $\alpha$-Hölder seminorm of the $k$th derivative. If $(z,\alpha)\notin H_k$ then $z\notin E_{\infty,m}$, since a Gevrey germ implies all the finite Hölder conditions. The fiber of $L_{k,m}$ is closed and downward closed, so some rational $q_i=q<\alpha$ is outside that fiber. As $z\notin H_k(1)$ we have $z\in V_{ij}$ for every $j$. Select one $l$ giving value one in each repetition. The quotients in \eqref{eq:pulselower} at derivative order $k$ divided by the distance to the power $\alpha$ are a fixed positive multiple of
+\[
+                        \delta^{q-\alpha}.
+\]
+They are unbounded already within $D_m$. This also holds with arbitrary signs.
+
+\subsection{Testing the Gevrey orders}
+
+For each rational $q=1+r>1$ take infinitely many intervals in $D_m$, with
+\[
+        V=\{z:(z,q)\notin J_m\},\qquad
+        b=\theta_V(z)\exp(-2r\delta^{-1/r}).
+\]
+Besides \eqref{eq:diagonal}, the value bound and $0<\delta\le\min(R/4,2^{-n})$, impose
+\[
+         \|H\|_{C^n}\le2^{-n},\qquad
+         \|H^{(j)}\|_\infty\le 2^{-n} C^{j+1}(j!)^q
+                   \quad(j\ge0)
+\]
+with an absolute constant $C$.
+
+To check the last bound, apply the Cauchy estimate on disks of radius $\delta/2$ centered at real $v$ with $|v|\le R$. The square root has no branch point in those disks and has absolute value bounded by $3$ there. Its $j$th derivative is bounded by $3j!(2/\delta)^j$. Now
+\[
+   e^{-r\delta^{-1/r}}\delta^{-j}
+              \le\left(\sup_{t>0} e^{-t}t^j\right)^r
+              \le(j!)^r .
+\]
+The remaining factor $e^{-r\delta^{-1/r}}$ times $\chi(v/R)$ has derivatives bounded by $2^{-n}(j!)^q$ once $\delta$ is small enough. Indeed for the fixed interval and fixed $r$ use the cutoff estimate of order $1+r/2$ and absorb its exponential into the spare factorial power. Leibniz's rule now gives the asserted bound, for example with $C=6$. All finite derivative norms can also be made as small as required. Thus the result is uniform even as $q$ tends to one.
+
+At the center, for even $j\ge2$,
+\[
+      |H^{(j)}(0)|
+      =\theta_V(z)e^{-2r\delta^{-1/r}}
+                   j!\,\delta^{1-j}\left|\binom{1/2}{j/2}\right|.
+\]
+Each factor in the absolute binomial product is at least $1/4$, so the last factor is at least $2^{-j}$. For fixed $z\in V$ take $j$ to be the largest even integer at most $\delta^{-1/r}$. If $1\le s<q$, the logarithm of the ratio to $(j!)^s$ is at least
+\[
+                     (q-s)j\log j-O_{q,z}(j)
+\]
+as $\delta\downarrow0$, by $j!\le j^j$. Thus no Gevrey bound of order $s$ holds on that $D_m$.
+
+If $(z,s)\in B$, it belongs to all sufficiently late $J_m$. Every active term in this part then has $q<s$, so the upper bound gives order $s$ on a neighborhood of zero. All the other parts vanish there by $z\in E_{\infty,m}$. For $s=1$ the root is identically zero near zero. Conversely if $(z,s)\notin B$, for each $m$ there is a rational $q>s$ with $(z,q)\notin J_m$, by closedness in the exponent. The lower bound gives the required failure, unchanged by signs. Independently of the Gevrey test, this part is always smooth by the $C^n$ bounds.
+
+\subsection{Putting the conditions together}
+
+Here a tail means a neighborhood of zero containing all $D_m$ for $m$ sufficiently large and none of the earlier intervals. The preceding estimates show the following.
+\begin{enumerate}
+\item If $z\in A_k$ for finite $k$, all integer and Hölder tests for lower orders eventually vanish. Indeed $z$ belongs to every $H_l(1)$ for $l<k$, so it eventually belongs to $E_{l,m}$ and satisfies $(z,1)\in L_{l,m}$. At order $k$ the integer test is eventually successful and the Hölder terms are always $C^k$ in the aggregate. Terms testing higher orders have $C^k$ norms tending to zero on a tail, including those testing smoothness once $m\ge k$. Thus $h_z$ is $C^k$ near zero. If $z\notin A_k$, the integer test at $k$ is active and fails on every $D_m$ with $m\ge k$, since $z$ cannot belong to the projections of $H_k$ or $B$.
+\item If $(z,\alpha)\in H_k$, the integer test for order $k$ itself also eventually vanishes. Its Hölder test gives the required bound. At order $k+1$ the integer test gives at least a Lipschitz bound at order $k$, even on failure. All higher tests give that much regularity on a tail by the lower derivative estimates, taking $m\ge k+1$. This proves the Hölder assertion since failure was already detected inside the intervals for order $k$.
+\item If $z\in A_\infty$, choose a tail where the first derivative terms vanish and the smoothness test succeeds. For each \emph{fixed} $m$ on this tail the other finite-order tests produce only finitely many nonzero terms, by $z\in H_k(1)$ for every $k$, the restrictions $O_{k,i+j}$ and pointwise finiteness in $l$. All these terms are smooth. For any fixed derivative order $p$, on a further tail the tests with $k\le p$ have vanished altogether, by the first two arguments. All terms from the higher finite orders have norms through order $p$ tending to zero. Thus the sum is smooth on the original tail. If $z\notin A_\infty$, the smoothness test fails on every $D_m$ at some finite derivative order, which can depend on $m$.
+\end{enumerate}
+
+Together with the Gevrey estimates, this proves the desired profile of the nonnegative square root. For the assertion about signed roots in Corollary~\ref{cor:root}, every smooth nonnegative function on an interval admits a $C^1$ square root. Choose the signs on the components of positivity so they reverse across each quadratic zero. These prescriptions are consistent since the components occur in linear order, with no cycle in their adjacency across such zeros. The argument of Section~\ref{sec:corner} verifies $C^1$ regularity. In the realization with $A_1=X$ take $P_{1,m}=X$ for all $m$ and omit the first derivative terms. Every failure still holds for any choice of signs, by the estimates on the central subintervals. In this version each active squared term is positive throughout the interior of its interval and flat at the endpoints. The derivative convergence in \eqref{eq:diagonal} shows that the sum is flat at every zero.
+
+For the upper bounds of that corollary apply Proposition~\ref{prop:rectangle} to
+\[
+           G(x,y)=(y^2-a(x))^2,\qquad y^2=a(x)
+\]
+and, for the nonnegative root, impose $y\ge0$. Use a countable choice of intervals and bounds as before. The remaining two joint bounds follow from the same compact witness argument as for arcs. This proves Corollary~\ref{cor:root}.
+
+\subsection{Forcing the sign by curvature}
+
+For the metric take the graph of
+\[
+       f_z=f_*+\tfrac12 t^2 P_z(x,y),\qquad
+       P_z=(y^2-a_z(x))^2+\phi_+(-y).
+\]
+As in Proposition~\ref{prop:four}, the curvature numerator
+\[
+      S_{tyty}=(t^2+P_z)(1+t^2(P_z)_{yy}/2)-t^2(P_z)_y^2
+\]
+is at least $(t^2+P_z)/2$ near zero. Indeed both $P_z$ and $(P_z)_y$ vanish at zero and $P_z\ge0$. At $t=P_z=0$ the first derivatives of $P_z$ vanish. The Hessian of $f_z$ has rank one and its third derivatives vanish, giving both required tensor identities by the Gauss equation. Thus the two zero sets agree locally and
+\[
+              Z(g_z):\qquad t=0,\quad y=\sqrt{a_z(x)} .
+\]
+Here $T=0$ by evenness and nondegeneracy in $t$, and $G=P_z$ starts with $y^4$. The quadratic curvature is unchanged from $g_*$ and the cubic term vanishes. The Taylor series of the metric is independent of $z$, since $a_z$ and $\phi_+$ are flat at zero.
+
+The induced metric depends continuously on $z$ in $\M$ and has the stated Gevrey bounds, also jointly for Euclidean parameters, since each class is stable under differentiation and products. Every regular arc normalizes over $x$ in its own regularity class as in Lemma~\ref{lem:arc}. The sole possible graph has precisely the prescribed regularities, proving Theorem~\ref{thm:four}.
+
+\section{Formal arcs at fourth order}\label{sec:qformal}
+
+We next compute the complexity of the formal test on $\mathcal Q_4$. It is lower than both of the geometric tests, but is no longer relatively closed.
+
+For a space $X$, use the following convention for the difference class $D_\omega(\Sigma^0_1)$. Take increasing open sets $U_0\subseteq U_1\subseteq\cdots$. A point belongs to the set they specify if the first index of membership is odd. A point outside their union is excluded. The dual class consists of the complements of these sets.
+
+\begin{theorem}\label{thm:qformal}
+On $\mathcal Q_4$ failure of the regular formal arc condition is $D_\omega(\Sigma^0_1)$-complete. In fact every set of this class on any metric space is the failure set for a continuous family of graph metrics in $\mathcal Q_4$, real analytic in the spatial coordinates. On $\mathcal Q_4$ even a continuous selection in a rectangle about zero as above, passing through zero, supplies a regular formal arc.
+\end{theorem}
+
+\begin{proof}
+Use the local charts of Section~\ref{sec:four}. The normal equation determines $t=T(x,y)$ formally. The leading quartic forces the linear term in $x$ to be nonzero on every regular formal solution, so we can use $x$ as parameter. Write $D=\R[[x]]$ and $K=\R((x))$.
+
+Prepare the Taylor series of $G$ formally as a unit times a monic polynomial of degree four in $y$, reducing to $y^4$ modulo $x$. The coefficients depend continuously, coefficient by coefficient, on the series of $G$. Indeed the unit modulo $x$ is $G(0,y)/y^4$. When lifting a factorization modulo $x^m$ to one modulo $x^{m+1}$, divide the error coefficient at $x^m$ by that initial unit. Its terms below degree four in $y$ give the unique correction to the polynomial, and division of what remains by $y^4$ determines the unit correction after restoring the initial factor. The identical procedure gives division with remainder by the monic factor.
+
+Translate $u=y-c(x)$ to obtain
+\[
+                   P=u^4+p u^2+q u+r,\qquad p,q,r\in xD.
+\]
+In the translated variable take the remainders modulo $P$ of every component of the restricted $\mathcal W$ and also include $P_u$. Denote the finite list by $W_i$.
+Indeed the normal equation is a linear combination of the original first derivatives. By the chain rule $G_y$ vanishes at every solution, and on $P=0$ the factor multiplying $P_u$ in $G_y$ is a unit. A common root in $K$ of $P$ and the $W_i$ gives a formal solution. Such a root has positive order or is zero, since otherwise its fourth power would strictly dominate the other terms of $P$.
+
+Let $C$ be the condition that these polynomials have a common root over an algebraic closure of $K$. This condition is closed in the parameters. Indeed the ideal generated by the $W_i$ in $K[u]/(P)$ is spanned by the remainders of $u^j W_i$ for $0\le j<4$. It is proper exactly when the common root exists, by the polynomial gcd criterion. Its dimension is less than four exactly when all the four-rowed minors of the coefficient matrix vanish. This imposes closed equations on Taylor coefficients.
+
+The same invariants used for the smooth problem give descent over $K$. Suppose a common root $\xi$ is outside $K$. Identity~\eqref{eq:invariant} with $d=6\xi^2+p$ holds in the algebraic closure. Since $d^2,d^3\in K$, either $d=0$ or $d=d^3/d^2\in K$. Thus $\xi^2\in K$. Now
+\[
+                 q+(4\xi^2+2p)\xi=0.
+\]
+Independence of $1,\xi$ over $K$ gives $q=0$, $\xi^2=-p/2=:a$ and then $r=a^2$. Similarly the linear remainder of every $W_i$ modulo $u^2-a$ must vanish.
+Write $E$ for the closed condition
+\[
+              P=(u^2-a)^2,\qquad u^2-a\ \text{divides every } W_i.
+\]
+The remainders defining $E$ use only operations in $D$, since the quadratic is monic. Off $E$, therefore, $C$ already implies a regular formal solution. On $E$ one exists exactly when $a$ is a square in $D$, that is, it is zero or its first nonzero coefficient is positive and has even index. For the latter case one takes out the even power of $x$ and expands the square root of a unit with positive constant term.
+
+This gives an open-set procedure for failure. Start with the empty set at index zero, failure of $C$ at index one and failure of $E$ at index two, taking cumulative unions. Then read the coefficients of $a$ in order, giving two successive indices to each. At the odd index include all values of that coefficient which certify failure if it is the first nonzero one. At the even index include every nonzero value. These are open conditions, and the cumulative unions have the desired parity.
+Take the union at each index over the open charts. At a point, the first index of the union is the least of the available first indices, which has the correct parity in its chart. If there is no index, the point passes the formal test.
+
+For continuous selections, use the smooth center and square from Lemma~\ref{lem:centre} at the origin. If the square vanishes to finite order it has even order $2j$, and its root on the positive half-interval has the form $\pm x^j$ times a smooth positive unit. The resulting smooth extension from the right gives the formal solution by taking Taylor series. If the square is flat, its root is flat in value, so evaluating the equations at the smooth center instead changes their values by $o(|x|^m)$ for every $m$. Again take Taylor series.
+
+Finally let $U_j$ specify a set of the desired class on a metric space $X$. With $\theta$ as in Section~\ref{sec:pulses}, use
+\[
+         a_z(x)=\sum_{j\ge0}(-1)^j 16^{-j}
+                       \theta_{U_j}(z)x^{2j+4}.
+\]
+The series is analytic on $(-2,2)$ and depends continuously on $z$ in the smooth topology. Use the graph of
+\[
+                  f_*+\tfrac12 t^2(y^2-a_z(x))^2 .
+\]
+As before $T=0$, the reduced term starts with $y^4$, and the equations at $t=0$ reduce to $y^2=a_z(x)$, now also as formal equations. In fact the square in $S_{tyty}$ must vanish in a domain, and the factor inside it suffices for the vanishing of the Hessian minors and their derivatives. The first nonzero coefficient of $a_z$, if any, has even index and its sign is negative exactly on the prescribed set. This proves the reduction.
+\end{proof}
+
+\section{Which geometric tests can accompany the formal one?}\label{sec:joint}
+
+The two classifications still leave a compatibility question. If we specify the formal test as well as all the regularities, are the individual bounds and the evident inclusions enough? One difficulty is already visible in
+\[
+                         (y^2-x^{2j})^2 .
+\]
+A switch between the two smooth branches at the origin costs exactly the $j$th derivative. At the same time the coefficient at degree $2j$ certifies that a formal choice is possible. The two occurrences of $j$ are linked in the general problem too.
+
+Let $D$ be the set of parameters with a regular formal arc. Write $A_0$ for the set with a bi-Lipschitz arc through $0$ in $Z(g)$, with $0$ corresponding to an interior point of the interval. This records a geometric condition even at a corner. It makes no choice of direction for the projection.
+
+\begin{theorem}\label{thm:joint}
+On any metric space $X$, a system
+\[
+                        (D,A_0,A_k,H_k,A_\infty,B)_{k\ge1}
+\]
+occurs for a continuous family in $\mathcal Q_4$ exactly under the following conditions.
+\begin{enumerate}
+\item The conditions of Theorem~\ref{thm:four} hold, $A_0$ is $\F$ and $A_1\subseteq A_0\subseteq D$.
+\item There are increasing open sets $U_1,U_2,\ldots$ in $X$ such that $X\setminus D$ consists precisely of points whose first index of membership is odd. Points with no index belong to $D$. On every layer $U_{2j}\setminus U_{2j-1}$,
+\begin{equation}\label{eq:cost}
+                  A_j=A_\infty,\qquad
+                  A_0=H_{j-1}(1)\quad\text{if }j\ge2 .
+\end{equation}
+The first equality applies also for $j=1$.
+\end{enumerate}
+If the metrics must belong to every $\G^s$, $s>1$, add just one condition on these same layers,
+\begin{equation}\label{eq:gcost}
+          A_\infty=B(s)\qquad\text{for every }s>1 .
+\end{equation}
+In both versions graph metrics suffice. For open Euclidean parameter spaces the realizing metrics can be taken jointly smooth, and jointly in all the indicated Gevrey classes in the second version.
+\end{theorem}
+
+For example, on every finite layer of this presentation the smooth arc test is $\F$, since $A_j=A_\infty$ forces $A_\infty=H_j(1)$ there. The full $\Sigma^0_4$ complexity can persist on the closed set of points with no index.
+
+This is a genuine joint restriction. On $X=[0,1]$ take $D=(0,1]$, prescribe $A_0$ and every finite-order section to equal $D$, take $A_\infty=D\setminus\mathbb Q$, and take $B$ empty. The individual bounds and inclusions hold. But the closed set of points with no index must be disjoint from a neighborhood of zero. On a punctured interval there, $A_\infty$ would be a countable union of $\F$ sets, contrary to the Baire category theorem.
+
+\subsection{What a bi-Lipschitz arc forces}
+
+The lower and upper Lipschitz bounds with a fixed integer constant on $[-1,1]$ give a compact family of arcs in the cube. The closed incidence test of Section~\ref{sec:bounds} shows that $A_0$ is $\F$. Shrinking an interval around a regular point of a $C^1$ arc gives the inclusion $A_1\subseteq A_0$.
+
+Work in any one of the local charts of Section~\ref{sec:four}. Use smooth preparation at zero with the notation $u=y-c(x)$ and $P=u^4+p u^2+q u+r$ of Lemma~\ref{lem:centre}. The Taylor series of these data agree with the formal construction of Section~\ref{sec:qformal}, by uniqueness of formal preparation. In particular $c(0)=0$, and $p,q,r$ have orders at least $2,3,4$ respectively, since the product with a unit has order four.
+
+Use a hat for a Taylor series. Define the closed condition
+\[
+             E_*:\qquad \widehat P=(u^2-a)^2,\qquad a=-\widehat p/2 .
+\]
+This condition concerns the polynomial alone. Recall that $C$ in Section~\ref{sec:qformal} also tests the remaining equations.
+
+\begin{lemma}\label{lem:arms}
+A bi-Lipschitz arc implies the existence of a regular formal arc.
+Off $E_*$ it also implies the existence of a regular smooth arc. On $E_*$ with $\operatorname{ord}a=2j<\infty$ it implies existence of a regular $C^{j-1,1}$ arc if $j\ge2$, and any regular $C^j$ arc there has a smooth regular parametrization.
+\end{lemma}
+
+\begin{proof}
+Call the two parts of the arc on either side of the parameter zero its arms. Near zero, points of $Z(g)$ have $|y|\le M|x|$ for some $M$. Otherwise normalized secants would have a limiting vertical direction contradicting the leading quartic. Also $t=T(x,y)$ is of order at least two. On each arm $x$ therefore has constant nonzero sign and its image contains a punctured half-interval. This argument uses no monotonicity of $x$.
+
+On each covered half-interval the value $d=6u^2+p$ is determined by \eqref{eq:invariant} and is smooth up to zero. Indeed if the displayed cube has finite order, that order is divisible by three by comparison with the square, and one extracts the power of $x$ before taking a smooth cube root. If the cube is flat so is the square, and one can extend both powers by zero to the other side and apply Joris's theorem. Hence
+\[
+                     u^2=b(x):=(d(x)-p(x))/6
+\]
+is smooth up to zero and $b(x)=O(x^2)$.
+
+If both arms lie on the same side, they give distinct points over each sufficiently small $x$ on that side. Thus both values of $u$ occur and $P=(u^2-b(x))^2$ there. The distance between these points is bounded below by a positive multiple of $|x|$. In fact their two parameter values have opposite signs and absolute values at least $|x|$ divided by the upper Lipschitz constant. Use the lower Lipschitz bound for their separation. Since $T$ is locally Lipschitz, $\sqrt{b(x)}$ is bounded below by a positive multiple of $|x|$. This gives $E_*$ with $a$ of order two. Either branch on this half-interval thus extends smoothly through zero as a function, by extracting $x^2$ from $b$. Taking Taylor series gives a regular formal solution.
+
+Suppose now that the arms lie on opposite sides. In this case $b$ is smooth across zero by \eqref{eq:invariant} and Joris's theorem. If $b$ is flat, substitution of $y=c(x)$ into the restricted equations gives flat functions, since at every small $x$ a solution differs from that value by less than every power of $|x|$. This supplies a formal solution. If $E_*$ fails, then $\widehat p\ne0$, since $q=-4u^3-2pu$ and $r=3u^4+pu^2$ are flat. Write $p=x^h p_0$ with $p_0(0)\ne0$. Set $u=x^{h+1}v$ and divide $P_u=0$ by $x^{2h+1}$. This yields
+\[
+                4x^{h+2}v^3+2p_0 v + q/x^{2h+1}=0 .
+\]
+There is a unique smooth solution near $v=0$, by the implicit function theorem. Every point contributed by the arms satisfies this equation with $v\to0$, so this smooth graph works for the full system.
+
+Finally, if $b$ has finite order, write $b=x^{2j}l(x)$ with $l(0)>0$. The values on each arm must satisfy
+\[
+                        u=\pm x^j\sqrt{l(x)}
+\]
+with one sign throughout that arm, by continuity. Each side therefore gives a formal solution, and on $E_*$ the series of $b$ is necessarily $a$. The graph obtained by joining the two sides is smooth for matching signs and is $C^{j-1,1}$ for $j\ge2$ in either case.
+
+Different signs would give distinct formal repeated roots, forcing $E_*$. This proves the assertion off $E_*$. On $E_*$ any regular $C^j$ arc normalizes over $x$, and equality of its two $j$th derivatives forces matching signs. This includes $j=1$ even if the original bi-Lipschitz arc used just one side.
+\end{proof}
+
+\subsection{An open test that records the order}
+
+Here is a refinement of the procedure in Section~\ref{sec:qformal}. At index one include failure of $C$ and also the condition that the leading quartic $G_4(1,v)$ has no real root. This second condition is open since the leading coefficient stays nonzero locally, and either condition precludes formal existence.
+
+At index two include failure of $E_*$ and the condition $[x^2]a>0$, where $a=-\widehat p/2$ is defined regardless of $E_*$. Subject to passing the first step these are successes. Indeed off $E_*$ descent applies, and on $E_*$ with $a$ a square, $C$ supplies a root of $u^2-a$ satisfying the remaining equations. If $[x^2]a<0$ on $E_*$ the first step has already decided failure since the leading quartic in $v$ is a nonzero multiple of
+\[
+                     ((v-c'(0))^2-[x^2]a)^2 .
+\]
+Thus the undecided cases satisfy $C,E_*$ and $[x^2]a=0$.
+
+At odd index $2j-1\ge3$ include the two open conditions
+\[
+                  [x^{2j-1}]a\ne0\qquad\text{or}\qquad [x^{2j}]a<0.
+\]
+At even index $2j\ge4$ include $[x^{2j}]a>0$. Take cumulative unions and unite the open sets at each index over all charts. The parity argument of Section~\ref{sec:qformal} applies again. A first entry at $2j$ is a first entry in some chart at that very index. In that chart Lemma~\ref{lem:arms} gives \eqref{eq:cost}. The equivalence at $j=1$ off $E_*$ uses the implication from a bi-Lipschitz arc to a smooth one. If there is no index, every chart has $C,E_*$ with $a=0$, so a formal solution exists.
+
+\subsection{Regularity on the finite layers}
+
+For the additional assertion \eqref{eq:gcost} we will need the following fact about a smooth solution of a single equation.
+Write $\G^{>1}$ for membership in $\G^s$ for every $s>1$ as a germ. In this notation the neighborhood may depend on $s$.
+
+\begin{lemma}\label{lem:gevroot}
+Let $G$ be a $\G^{>1}$ germ in two variables. Suppose a smooth real function $f$ with $f(0)=0$ satisfies
+\[
+                       G(x,f(x))=G_y(x,f(x))=0 .
+\]
+If $\widehat f$ has multiplicity two or three as a root of $\widehat G$ in the variable $y$, then $f$ belongs to $\G^{>1}$.
+\end{lemma}
+\begin{proof}
+Call the multiplicity $m$. Write $h$ for the finite order of $\partial_y^m G(x,f(x))$. Choose $N>h$ and let $w(x)$ be the Taylor polynomial of $f$ through degree $N$. Set
+\[
+             H(x,v)=x^{-mN-h}G(x,w(x)+x^Nv).
+\]
+This extends to a $\G^{>1}$ germ and $H(0,v)$ is a nonzero multiple of $v^m$. To see the divisibility and value, expand in $y$ about $f(x)$. All derivatives of lower order are flat along $f$, the displacement is $x^N(v+O(x))$, and $(m+1)N>mN+h$. Division of the numerator by the indicated power of $x$ preserves each $\G^s$ by Taylor's integral formula, since differentiation a fixed number of times preserves that class. The function $v=(f-w)/x^N$ is smooth, vanishes at zero and satisfies $H=H_v=0$.
+
+For $m=2$ apply the Gevrey implicit function theorem to $H_v$ as in \cite[Theorem~1]{RS}. For $m=3$ repeat the calculation of Section~\ref{sec:cubic} for $H$. The implicit changes of variable, division by fixed powers of a coordinate, integration in a compact auxiliary interval, and composition in \eqref{eq:criticalvalue} all preserve $\G^{>1}$. We explain the one operation there for which a loss of order matters.
+
+If $V(x,u)$ is even in $u$ and belongs to $\G^s$, then $V(x,\sqrt w)$ has Gevrey bounds of order $2s-1$ up to $w=0$ on $w\ge0$. Indeed the operator $L=(2u)^{-1}\partial_u$ acts on even functions by
+\[
+                    L V(x,u)=\tfrac12\int_0^1 V_{uu}(x,tu)\,\dd t .
+\]
+Iterating gives, on small symmetric intervals in $u$,
+\[
+ \|\partial_x^i L^j V\|_\infty
+          \le \frac{j!}{(2j)!}\|\partial_x^i\partial_u^{2j} V\|_\infty .
+\]
+The integral contributes the product of $1/(2(2l-1))$ for $1\le l\le j$, since applying $L$ to a rescaled function brings down the square of the scale.
+Using $(i+2j)!\le2^{i+2j}i!(2j)!$ and $(2j)!\le4^j(j!)^2$ gives the claimed order. The same argument applies to the odd part divided by $u$. Substitution of the smooth nonnegative square from the cubic calculation preserves these bounds at any fixed resulting Gevrey order. One can substitute the square plus $\varepsilon>0$ first. The usual composition estimates from the chain rule use just the derivative bounds on the range, uniformly as $\varepsilon$ decreases to zero, and each derivative converges.
+
+Since $s$ could be taken arbitrarily close to one, the resulting square and cube of the transformed root belong to $\G^{>1}$. By Thilliez's theorem \cite[Theorem~2.2.1]{Thilliez} so does that root. Indeed for each $s>1$ the weight $M_i=(i!)^{s-1}$ satisfies moderate growth since $M_{i+j}\le 2^{(s-1)(i+j)}M_iM_j$. Inverting the changes of variable proves the lemma.
+\end{proof}
+
+On a finite even layer use the chart giving that index. The formal polynomial in this chart cannot be $u^4$. The formal root of any regular smooth arc is repeated and has multiplicity at most three. If the metric belongs to every $\G^s$, $s>1$, the normal equation gives $T$ and hence $G$ in $\G^{>1}$. Lemma~\ref{lem:gevroot} and substitution of $T$ give \eqref{eq:gcost}. This completes necessity.
+
+\subsection{Realizing the full system}
+
+Use the data of the theorem and the increasing open sets $U_n$. We construct a nonnegative planar function, then use it in the graph metric of Section~\ref{sec:pulses}. Three decisions must agree. We first obtain the desired formal test. Then we allow a geometric arc exactly on $A_0$. Finally we decide whether its two halves can be joined smoothly.
+
+Let $a_z^0=h_z^2$ come from the construction of Section~\ref{sec:pulses} for the prescribed system with $D,A_0$ omitted. It vanishes for $x\le0$. Put
+\[
+  \tau_n(z)=\sum_{i=1}^n2^{-i}\theta_{U_i}(z),\qquad
+  b_z(x)=\sum_{n\ge2} e_n \tau_n(z)x^n,\qquad
+  a_z(x)=b_z(x)+a_z^0(x),
+\]
+where $0<e_n\le 16^{-n}$. Thus $b_z$ is analytic in $x$, and $\tau_n$ is nondecreasing in $n$ and positive exactly on $U_n$. For Euclidean parameters take the $e_n$ small enough for joint membership in all $\G^s$, $s>1$, by the diagonal estimate \eqref{eq:diagonal} on compact sets. A first entry $n\ge2$ makes the initial term of $a_z$ a positive multiple of $x^n$. With no entry we recover $a_z^0$.
+
+For the smooth version choose a smooth function $c_z$ flat at zero and supported on $x\le0$, whose Gevrey orders at zero are exactly the specified ones, $(z,s)\in B$. Take the reflected sum of just the Gevrey terms of Section~\ref{sec:pulses}. For joint smoothness in the Euclidean case take $\delta$ small enough also for the $C^n$ bounds on the terms with respect to all variables on the $n$th compact set. This is possible since at each fixed slot the parameter dependence is a fixed smooth factor times the small exponential. For the version requiring metrics in all $\G^s$, $s>1$, take $c_z=0$.
+
+Write $u=y-c_z(x)$ and start with
+\begin{equation}\label{eq:baseprofile}
+                (u^2-a_z(x))^2+\tau_1(z)x^4+\phi_+(x)\phi_+(-u).
+\end{equation}
+The last term will require $u\ge0$ on the positive side. We add two nonnegative functions flat at the origin. Choose increasing closed exhaustions $K_m$ of $A_0$ and $K_{j,m}$ of $H_j(1)$, and a nonnegative function $\psi_m$ positive on $D_m$ and zero off $D_m$, in every $\G^s$, $s>1$. For the first addition use
+\[
+               \sum_{m\ge1} d_m\,\theta_{X\setminus K_m}(z)
+                                    (\psi_m(x)+\psi_m(-x)) .
+\]
+This removes whole intervals on both sides of zero if $z\notin A_0$, and vanishes near zero otherwise.
+
+For the second addition use $L_z$ given by
+\begin{align*}
+ V_{j,m}&=(U_{2j}\cap\{z:\tau_{2j-1}(z)<1/m\})\setminus K_{j,m},\\
+ L_z(x,u)&=\sum_{m\ge1}\sum_{1\le j\le m}
+              d_{j,m}\,\theta_{V_{j,m}}(z)\psi_m(-x)\phi_+((-1)^j u).
+\end{align*}
+Here and in the first addition the constants $d_m,d_{j,m}$ are strictly positive. Choose them small enough for the same diagonal bounds as before in the independent variables $(x,u)$, also jointly with Euclidean parameters. Each summand vanishes near $x=0$, hence the two sums are flat there by convergence of all their derivatives. Substitute $u=y-c_z(x)$ at the end.
+
+Let $P_z(x,y)$ be the resulting function. The graph of
+\[
+                      f_*+\tfrac12 t^2 P_z(x,y)
+\]
+induces the required family of metrics. As at the end of Section~\ref{sec:pulses}, $T=0$ and the geometric problem reduces to $P_z=0$. Its leading quartic has coefficient one at $y^4$, and the curvature begins with the same quadratic term as before and has zero cubic term. The regularity and parameter dependence follow from the estimates above. For the formal condition, $\tau_1>0$ rules out a solution by the sum of squares in \eqref{eq:baseprofile}. Otherwise the condition is exactly that $\widehat b_z$ be a square, as in Theorem~\ref{thm:qformal}. Thus we get $D$.
+
+Outside $A_0$ the first addition prevents any nonconstant arc through the origin, since $x=0$ leaves only $y=t=0$ locally. On $A_0$ there are two cases.
+
+\smallskip
+\noindent\textit{No first index.}
+There is no sign condition on the negative side, where $u$ is forced to be zero anyway. The graph near zero is exactly $y=c_z(x)+h_z(x)$, $t=0$. It is bi-Lipschitz over $x$, since a nonnegative square root of a smooth nonnegative function is locally Lipschitz by the estimate of Section~\ref{sec:corner}. The regularities are as prescribed by Section~\ref{sec:pulses}. Adding the smooth translation on the negative side preserves all integer and Hölder tests. It preserves the Gevrey tests as well, since every positive answer holds on both sides and every failure for $h_z$ is witnessed on the positive side. The two pieces have zero jets at zero whenever they are smooth.
+
+\smallskip
+\noindent\textit{First index $2j$.}
+We have $a_z=x^{2j}l$ with $l$ smooth and $l(0)>0$. On every sufficiently late $D_m$ only the index $j$ can contribute to the second addition on $-D_m$. For smaller indices the required membership in $U_{2i}$ fails. For all $i>j$ we have the uniform lower bound $\tau_{2i-1}(z)\ge\tau_{2j}(z)>0$. The index $j$ itself contributes on every late interval exactly when $z\notin H_j(1)$, which here means $z\notin A_\infty$.
+
+On the positive side $u=x^j\sqrt l$. On the negative side we can always take $u=-x^j\sqrt l$. This gives a bi-Lipschitz graph and, if $j\ge2$, a $C^{j-1,1}$ graph. Every regular $C^1$ arc normalizes over $x$ and has constant choice of sign on each side. To have class $C^j$ the negative side must use $u=x^j\sqrt l$. This choice gives a smooth graph and is available precisely when the second addition vanishes near zero. The integer and Hölder tests follow from \eqref{eq:cost} and the original inclusions.
+
+For $s>1$, division by $x^{2j}$ and taking the positive square root of a unit give $x^j\sqrt l$ in $\G^s$. In the smooth version the orders that survive are therefore those of the translation $c_z$. In the second version \eqref{eq:gcost} gives the result. At $s=1$, membership in $B(1)$ makes both $a_z^0$ and $c_z$ identically zero near zero, so the matching graph is analytic. Conversely an analytic graph would have, on the positive side, $y^2-b_z=a_z^0$. The left side is analytic and the right side flat, forcing $h_z$ to vanish near zero and hence $z\in B(1)$ by Section~\ref{sec:pulses}. This proves Theorem~\ref{thm:joint}.
+
+\Needspace{9\baselineskip}
+\subsection{The real analytic case}
+
+\begin{corollary}\label{cor:analytic}
+If the metrics in $\mathcal Q_4$ are real analytic near zero, then $A_0$, $D$, all the $A_k$ including $A_\infty$ and all sections of $H_k,B$ coincide. Their common set ranges over the dual of $D_\omega(\Sigma^0_1)$ on every metric parameter space.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:arms} it suffices to pass from a regular formal solution to an analytic one. Use the analytic normal surface $t=T(x,y)$ and write $y=\widehat f(x)$ for the formal solution. If its multiplicity for $G$ is $m$, put $Q=\partial_y^{m-1}G$. Then $Q(x,\widehat f)=0$ formally and $Q_y(x,\widehat f)$ has finite order $h$. With $N>h$ and the truncation $w$ through degree $N$ the function
+\[
+                 x^{-N-h}Q(x,w(x)+x^N v)
+\]
+is analytic with value a nonzero multiple of $v$ at $x=0$, by the same Taylor division as in Lemma~\ref{lem:gevroot}. Its analytic implicit solution has the prescribed formal expansion by uniqueness. The full list now vanishes by analyticity. Theorem~\ref{thm:qformal} gives the exact range.
+\end{proof}
+
+\section*{Scope of the formal checks}
+
+The Lean proofs include \eqref{eq:invariant}, the two-slope factorization and the $G_\delta$ theorem for the endpoint tests in Section~\ref{sec:corner}. The latter proof starts with a closed incidence relation in a compact vertical interval, the double-root equations and the fourth derivative hypothesis. It uses Rolle's theorem, equicontinuity, Arzelà--Ascoli, properness of the graph projection and finite lists of tests.
+
+Here is the specialization of the last Lean theorem to lines. Use the two endpoints, their line values, the contact coordinate $b$ and the contact value $h$ as compact test coordinates. The closed condition includes vanishing of the third jet at $(b,h)$ and collinearity of the three points, written as a determinant. Use the smaller horizontal gap for $d$ and parameterize the segment affinely by $q\in[0,1]$. Then $L_q$ in the Lean file is the horizontal displacement from $b$, $E_q$ is the value of $G$ on the segment, and the positive constant there is the reciprocal of the lower bound in \eqref{eq:line}. The hypotheses on these data and the equivalence with absence of corners are checked in the paper.
+
+The other proofs include the comparison of absolute secant slopes, control of the derivative magnitudes, lifting of equicontinuity from magnitudes, and recovery of the derivative under the convergence and secant bounds. They also treat row conditions, the two levels of eventual vanishing, descent over a field of characteristic zero, gluing of parity tests and the eventual choice of the sign restriction on a finite layer.
+
+The geometric reductions, smooth and formal preparation, estimates for the square root and assembly of the classifications are proved in the text. The accompanying programs perform separate finite checks.
+
+\section*{Acknowledgment}
+Zirun Nie proposed exploring a connection between local isometric embedding and mathematical logic and encouraged revisiting questions left open in earlier work. Astra, the assistant in OpenAI Codex, formulated the problems, developed the constructions and proofs, compared them with the literature, and wrote the manuscript and verification programs. The revision and the indicated Lean proofs were prepared by Astra using a model of the GPT-6 family.
+
+\begin{thebibliography}{99}
+\raggedright\setlength{\itemsep}{5bp}\setlength{\parsep}{0bp}
+\bibitem{AKLM}
+D.~Alekseevsky, A.~Kriegl, M.~Losik and P.~W.~Michor,
+Choosing roots of polynomials smoothly,
+\emph{Israel Journal of Mathematics} \textbf{105} (1998), 203--233.
+\href{https://doi.org/10.1007/BF02780330}{doi:10.1007/BF02780330}.
+
+\bibitem{BCP}
+J.-M.~Bony, F.~Colombini and L.~Pernazza,
+On square roots of class $C^m$ of nonnegative functions of one variable,
+\emph{Ann. Sc. Norm. Super. Pisa Cl. Sci.} (5) \textbf{9} (2010), 635--644.
+\href{https://doi.org/10.2422/2036-2145.2010.3.08}{doi:10.2422/2036-2145.2010.3.08}.
+
+\bibitem{invariants}
+J.~E.~Cremona and T.~A.~Fisher,
+On the equivalence of binary quartics,
+\emph{Journal of Symbolic Computation} \textbf{44} (2009), 673--682.
+\href{https://doi.org/10.1016/j.jsc.2008.09.004}{doi:10.1016/j.jsc.2008.09.004}.
+
 \bibitem{Debs}
 G.~Debs and J.~Saint Raymond,
 The descriptive complexity of the set of arc-connected compact subsets of the plane,
@@ -907,6 +1572,13 @@ A.~S. Kechris,
 \emph{Classical Descriptive Set Theory},
 Graduate Texts in Mathematics \textbf{156}, Springer, New York, 1995.
 \href{https://doi.org/10.1007/978-1-4612-4190-4}{doi:10.1007/978-1-4612-4190-4}.
+
+\bibitem{Malgrange}
+B.~Malgrange,
+\emph{Ideals of Differentiable Functions},
+Tata Institute of Fundamental Research Studies in Mathematics, vol.~3,
+Oxford University Press, 1966, Chapter~V.
+\href{https://mathweb.tifr.res.in/Documents/Publications/Studies/SM_03-Ideals-of-Differentiable-Functions.pdf\#page=88}{The preparation theorem}.
 
 \bibitem{Nie}
 Z.~Nie,
@@ -932,5 +1604,11 @@ G.~Rond,
 Artin approximation,
 \emph{Journal of Singularities} \textbf{17} (2018), 108--192.
 \href{https://doi.org/10.5427/jsing.2018.17g}{doi:10.5427/jsing.2018.17g}.
+\bibitem{Thilliez}
+V.~Thilliez,
+Functions with ultradifferentiable powers,
+\emph{Results in Mathematics} \textbf{75} (2020), article 79.
+\href{https://doi.org/10.1007/s00025-020-01205-4}{doi:10.1007/s00025-020-01205-4}.
+
 \end{thebibliography}
 \end{document}

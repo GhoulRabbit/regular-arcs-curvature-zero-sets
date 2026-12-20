@@ -1,0 +1,77 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+All local modules rebuilt in an empty object directory.
+Dependency and toolchain pins are in lakefile.toml and lean-toolchain.
+Compiler option: -DwarningAsError=true
+
+ArcControl.lean  SHA-256 bac5d186f5a1de6dff0318e128ed1647ca7b461f4940d341b10bad3ac135d206
+  Arc.compare [Classical.choice, Quot.sound, propext]
+ArcCorner.lean  SHA-256 492f0a525a3c0b340625fcc3feb8acfa5d806bea09322fcf57c27f8827f0df77
+  Arc.Form.split [Classical.choice, Quot.sound, propext]
+  Arc.Form.separates [Classical.choice, Quot.sound, propext]
+ArcEq.lean  SHA-256 0260c9b86fd22ed61a1a7475f7521856caf7a42f60edff6e4309f33e6878fec2
+  Arc.thin_equicontinuous [Classical.choice, Quot.sound, propext]
+ArcFibre.lean  SHA-256 fd090e884bf14e205402c58d180f7a2e73756a625b8d72b3d01cebed7a91bdb5
+  Arc.compact_tests [Classical.choice, Quot.sound, propext]
+ArcField.lean  SHA-256 c2ec7cc99555f9896f9c56b6ac9d6d0c1296984c81af08aeb143d584e2f7b3d7
+  Arc.powers [Classical.choice, Quot.sound, propext]
+  Arc.linear_vanish [Classical.choice, Quot.sound, propext]
+  Arc.square_descends [Classical.choice, Quot.sound, propext]
+  Arc.nonsplit [Classical.choice, Quot.sound, propext]
+  Arc.eliminate [Classical.choice, Quot.sound, propext]
+ArcFirst.lean  SHA-256 07d4d3b708bbf712eddbaacdb7fc35bb13e9fa5bf3c02fa86cd3bcc1736deb4a
+  Arc.parity_glue [Classical.choice, Quot.sound, propext]
+  Arc.glue_open [Classical.choice, Quot.sound, propext]
+  Arc.unique_first []
+  Arc.chart_first []
+ArcGate.lean  SHA-256 f80ea1a2741c38c89d714e96c90a358139229c4b3263b0503ce90b352f4514c4
+  Arc.forced_sign [Classical.choice, Quot.sound, propext]
+ArcGdelta.lean  SHA-256 44044516bb74641b2119435dbc5bf5b65f01f6d95787cca9db505187b07d33d2
+  Arc.crossing_gdelta [Classical.choice, Quot.sound, propext]
+ArcGraph.lean  SHA-256 555972ac4479a17f9d912109a974db21df60d661a33f5d5fcc8d660568ff0cf4
+  Arc.closed_selections [Classical.choice, Quot.sound, propext]
+  Arc.graph_gdelta [Classical.choice, Quot.sound, propext]
+ArcLift.lean  SHA-256 96a4d8ee0612bb9710c2ca55ba918728ed724d7bc1247db336f2d4e6c50ae8e5
+  Arc.sign_or_zero [Classical.choice, Quot.sound, propext]
+  Arc.lift_interval [Classical.choice, Quot.sound, propext]
+  Arc.lift_family [Classical.choice, Quot.sound, propext]
+ArcLimit.lean  SHA-256 4624a7b8c53cde2c59efcba98f542c4b1dcae50eade15dcd5b7f59f365457785
+  Arc.recover_deriv [Classical.choice, Quot.sound, propext]
+ArcMargin.lean  SHA-256 5096f64105e86900315f19ac52abeb9dda7799086ebf651d695a8eb27842551a
+  Arc.margin_gdelta [Classical.choice, Quot.sound, propext]
+ArcMean.lean  SHA-256 27556f4b91467a480b3b4b563781b2871960cfd4a1f3be3da674c7b28a44922b
+  Arc.sample_between [Classical.choice, Quot.sound, propext]
+ArcOpen.lean  SHA-256 ad22a0cb6657204cdbfcbaa337e42986c2908a77ffd6b47b42473d62242057be
+  Arc.compact_forall [Classical.choice, Quot.sound, propext]
+  Arc.feasible_closed [Classical.choice, Quot.sound, propext]
+ArcProper.lean  SHA-256 7aa93d1efec8c85027f993d2071e50277fc4e4b6e4dd0bd2314b2b56f603e4e3
+  Arc.compact_graphs [Classical.choice, Quot.sound, propext]
+  Arc.proper_target_metric [Classical.choice, Quot.sound, propext]
+  Arc.proper_graphs [Classical.choice, Quot.sound, propext]
+ArcRolle.lean  SHA-256 f7d1b25182435aee6b6d3ac600bb04d8df447f02a48f50cb16374e596fe7cf80
+  Arc.fourth_zero [Classical.choice, Quot.sound, propext]
+  Arc.fourth_thin [Classical.choice, Quot.sound, propext]
+ArcRoot.lean  SHA-256 8f0fdd0f946b84df0157822db1b9a5026a20d4216b1d02863783490205f26ebf
+  Arc.repeated [Classical.choice, Quot.sound, propext]
+  Arc.invariants [Classical.choice, Quot.sound, propext]
+  Arc.cube_unique [Classical.choice, Quot.sound, propext]
+  Arc.same_square [Classical.choice, Quot.sound, propext]
+  Arc.two_roots [Classical.choice, Quot.sound, propext]
+ArcRows.lean  SHA-256 b8bc68ebc97ddd4a702c86649470de98ba17d5070bc9d3e1d0057ddb1ff42ae1
+  Arc.finite_window [Classical.choice, Quot.sound, propext]
+  Arc.detect [Classical.choice, Quot.sound, propext]
+ArcSlope.lean  SHA-256 08cf63c106842be25bf971887673ccb1b271a43518ddabf8c74b87582797a62e
+  Arc.sign_dist [Classical.choice, Quot.sound, propext]
+  Arc.near_slope [Classical.choice, Quot.sound, propext]
+  Arc.equal_abs_slopes [Classical.choice, Quot.sound, propext]
+  Arc.equal_abs_derivs [Classical.choice, Quot.sound, propext]
+ArcTail.lean  SHA-256 e92edf0e7c70ed18bb9092d945e295dae36c6720a2e253e67926fd0757677c66
+  Arc.within_band [Classical.choice, Quot.sound, propext]
+  Arc.tail [Classical.choice, Quot.sound, propext]
+ArcTest.lean  SHA-256 0f53f7d48fb9ad034b06186f593243271310930e4cb9c1b3c9787b35d37d1a21
+  Arc.endpoint_gdelta [Classical.choice, Quot.sound, propext]
+ArcThin.lean  SHA-256 24617df6c0e36161feb44d97514b8fecb0b6d3339e3963c3884ac325d07de4a6
+  Arc.thin_of_two [Classical.choice, Quot.sound, propext]
+  Arc.thin_near [Classical.choice, Quot.sound, propext]
+
+22 local modules passed.
+Exit status 0.
