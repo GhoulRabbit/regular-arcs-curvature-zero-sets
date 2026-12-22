@@ -37,7 +37,7 @@
 \noindent\textbf{Abstract.}
 For a smooth metric in three dimensions we ask when its curvature and first covariant derivative vanish along a regular arc through a given point. We determine simultaneously the possible sets of parameters for all integer, Hölder and Gevrey regularities. Without a finite-order restriction, smooth arc existence can be any analytic set over Baire space. With a nonzero reduced cubic term following a quadratic square it is $F_\sigma$ and every regular $C^1$ image admits a smooth parametrization. When that reduced term first appears in degree four we obtain an intermediate classification. The exact classes are $\Sigma^0_3$ for $C^1$ arcs and $\Sigma^0_4$ for every higher integer order and for smooth arcs. The quartic invariants reduce the choice of a repeated root to signs of a common magnitude. We use a finite obstruction to differentiable crossing and a compactness argument for the highest derivative. The converse realizes every compatible system by a single nonnegative square root, even in families with Euclidean parameters jointly Gevrey of every order above one. We also classify these sets jointly with formal and bi-Lipschitz arc existence. An increasing sequence of open sets records the formal test by the parity of first entry and the precise derivative at which two branches can fail to join.
 
-\section{Which regularities occur?}
+\section{Regularity classes of arcs in curvature zero sets}
 
 Consider a closed set through $0$ in the plane. Suppose that for every positive integer $k$ it contains a regular $C^k$ arc through $0$, and that all these arcs have the same Taylor polynomial to each order at which they can be compared. One might try to extract a smooth arc by passing to a limit. An arc may exist only on a very short interval, and bounds on the derivatives need not be uniform even after the tangent is normalized. In fact the set of parameters for which a smooth arc exists can be an arbitrary analytic set, even when all the finite-order arcs are graphs over the same interval.
 
@@ -110,7 +110,7 @@ Theorems~\ref{thm:four} and~\ref{thm:qformal} give exact tests at fourth order. 
 
 There is a final compatibility problem. Can the formal test be prescribed independently of what actually happens on intervals? Theorem~\ref{thm:joint} answers this by a sequence of open sets. The first set containing the parameter decides the formal test by its parity. If its index is $2j$, every regular $C^j$ arc has a smooth image germ, and a bi-Lipschitz arc already guarantees a $C^{j-1,1}$ arc for $j\ge2$. All the freedom left by this rule can be realized.
 
-\subsection{Related questions and method}
+\subsection{Previous results and regularity tests}
 
 Debs and Saint Raymond \cite{Debs} determined the descriptive complexity of arc-connectedness for planar compact sets. Their predicate quantifies over all pairs of endpoints and asks for a topological arc. In the present problem we fix one point and require a nonzero tangent there. Every set in our planar construction is arc-connected, and the sets are all ambiently bi-Lipschitz equivalent. The distinction comes entirely from the regularity of the individual arcs. We use the description of analytic sets by closed witnesses and Borel uniformization as in~\cite{Kechris}.
 
@@ -525,7 +525,7 @@ If a Borel uniformization existed, the codes for which it chooses an evaluation 
 Finally, for each of the two exponent-dependent problems in Section~\ref{sec:bounds} the set of admissible inputs is a countable union of closed projections with compact witness bounds. Choose the least successful bound $M$ in a Borel fashion. Within the corresponding compact space, cover it at each integer stage $n$ by finitely many closed balls of radius $2^{-n}$. Choose the first ball that still contains a witness in the intersection of all previously chosen balls. For every fixed finite history each such feasibility test is closed by compactness, so all choices are Borel. The nested intersections with the witness set have diameters tending to zero and determine a unique witness. It is a Borel function, being the limit of the selected centers.
 \end{proof}
 
-\section{A cubic term changes the answer}\label{sec:cubic}
+\section{Dependence on the cubic term}\label{sec:cubic}
 
 Write $R_j$ for the degree-$j$ homogeneous part of the coordinate components of the curvature at $0$, treating the components as a single vector. The examples in Theorem~\ref{thm:main} have $R_2=t^2 A$ for a fixed nonzero tensor $A$ and $R_3=0$. Consider the subspace $\mathcal Q\subseteq\M$ defined by
 \begin{equation}\label{eq:cubicclass}
@@ -560,7 +560,7 @@ Since $h_{tt}(0)\ne0$, solve $h_t=0$ uniquely near $0$ as $t=T(x,y)$ with $T=O(|
 \]
 Its first homogeneous term is the restriction of the cubic of $h$ to $t=0$, with nonzero $y^3$ coefficient. Every point of $Z(g)$ near zero must satisfy $G=G_y=0$. A regular $C^1$ arc in $Z(g)$ has a tangent in $t=0$ on which this cubic vanishes, so $x'(0)\ne0$. The identical leading-term argument works for formal arcs. We can use $x$ as parameter in both settings.
 
-\subsection{A square and a cube}
+\subsection{Quadratic and cubic terms}
 
 Replace $h$ by $-h$ if necessary so that $G_{yyy}(0)>0$. Solve $G_{yy}(x,y_0(x))=0$ for $y_0(0)=0$. Taylor's formula in $y$ gives
 \[
@@ -1228,7 +1228,7 @@ as $\delta\downarrow0$, by $j!\le j^j$. Thus no Gevrey bound of order $s$ holds 
 
 If $(z,s)\in B$, it belongs to all sufficiently late $J_m$. Every active term in this part then has $q<s$, so the upper bound gives order $s$ on a neighborhood of zero. All the other parts vanish there by $z\in E_{\infty,m}$. For $s=1$ the root is identically zero near zero. Conversely if $(z,s)\notin B$, for each $m$ there is a rational $q>s$ with $(z,q)\notin J_m$, by closedness in the exponent. The lower bound gives the required failure, unchanged by signs. Independently of the Gevrey test, this part is always smooth by the $C^n$ bounds.
 
-\subsection{Putting the conditions together}
+\subsection{Simultaneous regularity conditions}
 
 Here a tail means a neighborhood of zero containing all $D_m$ for $m$ sufficiently large and none of the earlier intervals. The preceding estimates show the following.
 \begin{enumerate}
@@ -1316,7 +1316,7 @@ The series is analytic on $(-2,2)$ and depends continuously on $z$ in the smooth
 As before $T=0$, the reduced term starts with $y^4$, and the equations at $t=0$ reduce to $y^2=a_z(x)$, now also as formal equations. In fact the square in $S_{tyty}$ must vanish in a domain, and the factor inside it suffices for the vanishing of the Hessian minors and their derivatives. The first nonzero coefficient of $a_z$, if any, has even index and its sign is negative exactly on the prescribed set. This proves the reduction.
 \end{proof}
 
-\section{Which geometric tests can accompany the formal one?}\label{sec:joint}
+\section{Compatibility of geometric and formal arc tests}\label{sec:joint}
 
 The two classifications still leave a compatibility question. If we specify the formal test as well as all the regularities, are the individual bounds and the evident inclusions enough? One difficulty is already visible in
 \[
@@ -1352,7 +1352,7 @@ For example, on every finite layer of this presentation the smooth arc test is $
 
 This is a genuine joint restriction. On $X=[0,1]$ take $D=(0,1]$, prescribe $A_0$ and every finite-order section to equal $D$, take $A_\infty=D\setminus\mathbb Q$, and take $B$ empty. The individual bounds and inclusions hold. But the closed set of points with no index must be disjoint from a neighborhood of zero. On a punctured interval there, $A_\infty$ would be a countable union of $\F$ sets, contrary to the Baire category theorem.
 
-\subsection{What a bi-Lipschitz arc forces}
+\subsection{Necessary conditions for bi-Lipschitz arcs}
 
 The lower and upper Lipschitz bounds with a fixed integer constant on $[-1,1]$ give a compact family of arcs in the cube. The closed incidence test of Section~\ref{sec:bounds} shows that $A_0$ is $\F$. Shrinking an interval around a regular point of a $C^1$ arc gives the inclusion $A_1\subseteq A_0$.
 
@@ -1527,7 +1527,7 @@ The other proofs include the comparison of absolute secant slopes, control of th
 The geometric reductions, smooth and formal preparation, estimates for the square root and assembly of the classifications are proved in the text. The accompanying programs perform separate finite checks.
 
 \section*{Acknowledgment}
-Zirun Nie proposed exploring a connection between local isometric embedding and mathematical logic and encouraged revisiting questions left open in earlier work. Astra, the assistant in OpenAI Codex, formulated the problems, developed the constructions and proofs, compared them with the literature, and wrote the manuscript and verification programs. The revision and the indicated Lean proofs were prepared by Astra using a model of the GPT-6 family.
+I proposed exploring a connection between local isometric embedding and mathematical logic and encouraged revisiting questions left open in earlier work. Astra, an AI assistant from OpenAI, formulated the problems, developed the constructions and proofs, compared them with the literature, and wrote the manuscript and verification programs. The revision and the indicated Lean proofs were prepared by Astra using a model of the GPT-6 family.
 
 \begin{thebibliography}{99}
 \raggedright\setlength{\itemsep}{5bp}\setlength{\parsep}{0bp}

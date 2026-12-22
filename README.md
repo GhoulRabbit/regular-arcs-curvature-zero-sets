@@ -66,7 +66,7 @@ python -B verify_quartic.py
 
 Astra, the GPT-6-family assistant in OpenAI Codex, developed the constructions and proofs, checked the sources, wrote the manuscript and programs and formalized the indicated parts in Lean. This is a preprint.
 
-PDF SHA-256 `6432db148faa6abe6eb984a6f2bdd83bb724a06df3fe12207e800652919c9a4d`
+PDF SHA-256 `64af65725fb8d5bdf5e10ac2a7a7ba0a36be94e3fd787f59d4fe07b7aba70f42`
 
 ## Citation and versions
 
