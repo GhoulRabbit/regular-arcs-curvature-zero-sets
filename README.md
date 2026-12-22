@@ -4,33 +4,45 @@ Zirun Nie · Qiuzhen College, Tsinghua University · Version 2.0 · 21 December 
 
 [Paper page](https://ghoulrabbit.github.io/regular-arcs-curvature-zero-sets/) · [Paper (PDF)](paper.pdf) · [TeX source](paper.tex) · [Citation file](CITATION.cff) · [All preprints](https://ghoulrabbit.github.io/)
 
-## Can curvature and its first covariant derivative vanish along a smooth regular arc?
+## Simultaneous vanishing of curvature and its first derivative
+
+Can curvature and its first covariant derivative vanish along a smooth regular arc?
 
 We study germs through a fixed point of a smooth three-dimensional metric. With the whole Taylor series fixed, the set of parameters admitting a smooth regular arc can be any analytic set over Baire space. Even when every parameter admits one, Borel choice may fail. If the quadratic curvature term is ℓ²A ≠ 0 and the cubic is nonzero on the plane ℓ = 0, the image germ of a regular C¹ arc is unique and smooth. The geometric test is then Fσ-complete and the formal test relatively closed.
 
-## What changes when the reduced equation starts in degree four?
+## Reduced equations with quartic leading term
+
+What changes when the reduced equation starts in degree four?
 
 With the same quadratic condition, suppose the cubic vanishes on that plane and some component starts at degree four on the normal critical surface. Theorem 9.1 gives the exact classes Σ⁰₃ for C¹, Σ⁰₄ for each integer k ≥ 2 and for smoothness, and Fσ jointly for the Hölder and Gevrey exponents. There are Borel choices. For a double root of a depressed quartic, the square and cube of a single expression are quartic invariants. This gives a common smooth square at quadruple contact. Finite lists of lines test corners and absolute secant slopes control the highest derivative.
 
-## How smooth can the square root of a smooth nonnegative function be?
+## Regularity of square roots of nonnegative functions
+
+How smooth can the square root of a smooth nonnegative function be?
 
 Corollary 9.2 realizes all compatible parameter sets at once by the nonnegative square root of one function per parameter. Each squared function can be flat at zero and in every Gevrey class of order above one. With arbitrary signs, the only additional requirement is that C¹ existence hold everywhere. The proof uses independently adjustable rounding scales at small positive minima. For instance, all finite derivative orders can occur as germs everywhere while the smooth germ exists on any prescribed Σ⁰₄ set.
 
-## Do formal arcs and bi-Lipschitz arcs determine the derivative threshold?
+## Derivative thresholds for formal and bi-Lipschitz arcs
+
+Do formal arcs and bi-Lipschitz arcs determine the derivative threshold?
 
 Theorems 11.1 and 12.1 classify all the tests together. An increasing sequence of open sets records formal failure by odd first entry. On a first entry at 2j, a regular C^j arc has a smooth parametrization. For j ≥ 2, even a bi-Lipschitz arc guarantees one of class C^{j−1,1}. In the real analytic case all existence tests coincide and formal failure is complete for the first infinite level Dω of the difference hierarchy over open sets. The geometric motivation comes from local isometric embedding at curvature zeros. The realizing examples already embed in Euclidean four-space.
 
 [Local isometric embedding, §3](https://ghoulrabbit.github.io/curvature-zero-embedding/) · [Glaeser](https://doi.org/10.5802/aif.146) · [Bony, Colombini and Pernazza](https://doi.org/10.2422/2036-2145.2010.3.08) · [Joris](https://doi.org/10.1007/BF01899535) · [Thilliez](https://doi.org/10.1007/s00025-020-01205-4)
 
-## 曲率与一阶协变导数能否沿一条过原点的正则光滑弧同时恒零？
+## 光滑弧上曲率与一阶协变导数的共同零点
+
+曲率与一阶协变导数能否沿一条过原点的正则光滑弧同时恒零？
 
 固定原点处全部 Taylor 系数，光滑弧存在性仍可达到解析完全集的复杂度。二次曲率项为线性型的平方乘非零张量，且三次项在零平面上非零时，正则 C¹ 弧的像芽唯一，且可光滑参数化。定理 8.4 还给出有限阶判据所需的最低统一度量喷射阶数。
 
-## 光滑非负函数的平方根有多光滑？
+## 光滑非负函数平方根的正则性
+
+光滑非负函数的平方根有多光滑？
 
 在法向临界面上首先出现四次项时，正则 C¹ 弧的存在性恰为 Σ⁰₃，其余整数阶和光滑弧的存在性恰为 Σ⁰₄，Hölder 与 Gevrey 指数的联合条件恰为 Fσ。单个非负平方根就能同时实现全部相容的情形。定理 12.1 把形式弧和双 Lipschitz 弧也纳入分类，给出两侧分支首次可能失去可微性的阶数。
 
-## In the paper
+## Main results
 
 - [Page 2 — Unrestricted families](paper.pdf#page=2)
 - [Page 18 — When Borel choice fails](paper.pdf#page=18)
@@ -64,7 +76,7 @@ python -B verify_quartic.py
 
 [Verification notes](verification.md) · [Quartic program](verify_quartic.py) · [Quartic counts](quartic-checks.json) · [Original tests](verify.py) · [Jet tests](verify_jets.py) · [Root file checksums](SHA256SUMS)
 
-Astra, the GPT-6-family assistant in OpenAI Codex, developed the constructions and proofs, checked the sources, wrote the manuscript and programs and formalized the indicated parts in Lean. This is a preprint.
+Astra, an AI assistant from OpenAI, developed the constructions and proofs, checked the sources, wrote the manuscript and programs and formalized the indicated parts in Lean. The model belonged to the GPT-6 family. This is a preprint.
 
 PDF SHA-256 `64af65725fb8d5bdf5e10ac2a7a7ba0a36be94e3fd787f59d4fe07b7aba70f42`
 
